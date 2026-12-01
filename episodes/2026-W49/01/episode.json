@@ -1,0 +1,84 @@
+{
+  "id": "2026-W49-01",
+  "status": "draft",
+  "style": "photo",
+  "cast": "하은: 40대 초반 한국 여성, 귀 아래까지 오는 단정한 검은 단발머리, 연한 청록색 카디건에 흰 블라우스. 민수: 40대 중반 한국 남성, 짧은 검은 머리(옆머리에 흰 머리 조금), 감색 재킷에 흰 셔츠. 같은 문화센터에서 알게 된 사이(존댓말, 해요체). 베트남어 호칭: 서로 tôi / anh Min-su / chị Ha-eun.",
+  "topic": {
+    "ko": "강의 안내문 보기",
+    "en": "Looking at the course notice",
+    "vi": "Xem thông báo khóa học"
+  },
+  "scene": "문화센터 로비 게시판 앞",
+  "characters": [
+    {
+      "id": "haeun",
+      "name": "하은",
+      "color": "#d64b72",
+      "voice": "Kore"
+    },
+    {
+      "id": "minsu",
+      "name": "민수",
+      "color": "#3f6fd1",
+      "voice": "Charon"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "haeun",
+      "shot": "shotC.png",
+      "emotion": "curious and cheerful, sharing some news",
+      "emotion_ko": "궁금하고 밝게, 소식을 전하듯",
+      "ko": "민수 씨, 문화센터에서 새 강의 안내문이 나왔어요.",
+      "en": "Min-su, the culture center has posted a notice about its new classes.",
+      "vi": "Anh Min-su ơi, Trung tâm Văn hóa vừa có thông báo về các khóa học mới rồi.",
+      "vi_back_ko": "민수 씨, 문화센터에서 방금 새로운 강좌에 대한 공지가 나왔어요."
+    },
+    {
+      "speaker": "minsu",
+      "shot": "shotB.png",
+      "emotion": "surprised and interested",
+      "emotion_ko": "조금 놀라고 관심을 보이며",
+      "ko": "벌써 나왔어요? 어떤 강의가 있어요?",
+      "en": "Is it out already? What classes are there?",
+      "vi": "Có rồi à? Có những khóa học nào vậy?",
+      "vi_back_ko": "벌써 나왔나요? 어떤 강좌들이 있나요?"
+    },
+    {
+      "speaker": "haeun",
+      "shot": "shotC.png",
+      "emotion": "calm and matter-of-fact, reading from the notice",
+      "emotion_ko": "안내문을 읽어 주듯 차분하게",
+      "ko": "인문학이랑 요가, 사진 수업이 있어요.",
+      "en": "There are humanities, yoga, and photography classes.",
+      "vi": "Có lớp nhân văn, yoga và nhiếp ảnh.",
+      "vi_back_ko": "인문학, 요가, 사진 수업이 있습니다."
+    },
+    {
+      "speaker": "minsu",
+      "shot": "shotB.png",
+      "emotion": "relaxed and friendly, asking back",
+      "emotion_ko": "편안하고 다정하게 되물으며",
+      "ko": "저는 사진 수업이 재미있어 보여요. 하은 씨는요?",
+      "en": "The photography class looks fun to me. What about you, Ha-eun?",
+      "vi": "Tôi thấy lớp nhiếp ảnh có vẻ thú vị. Còn chị Ha-eun thì sao?",
+      "vi_back_ko": "사진 수업이 꽤 재미있을 것 같네요. 하은 씨는 어때요?"
+    },
+    {
+      "speaker": "haeun",
+      "shot": "shotA.png",
+      "emotion": "hesitant and thoughtful, in no hurry",
+      "emotion_ko": "망설이며 생각에 잠겨, 서두르지 않고",
+      "ko": "저는 아직 잘 모르겠어요. 천천히 생각해 볼게요.",
+      "en": "I'm not sure yet. I'll take my time thinking it over.",
+      "vi": "Tôi vẫn chưa biết nữa. Để tôi suy nghĩ từ từ.",
+      "vi_back_ko": "저도 아직 잘 모르겠어요. 천천히 생각해 볼게요."
+    }
+  ],
+  "shots": {
+    "shotA": "문화센터 로비 게시판 앞. 하은과 민수가 나란히 서서 안내문(글자는 흐리게)을 보며 이야기하는 투샷",
+    "shotB": "민수 클로즈업. 사진 수업이 재미있어 보인다며 편안하게 웃는 표정",
+    "shotC": "하은 클로즈업. 아직 잘 모르겠다며 망설이고 생각에 잠긴 표정"
+  },
+  "uploads": {}
+}

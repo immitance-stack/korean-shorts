@@ -1,0 +1,94 @@
+{
+  "id": "2026-W49-04",
+  "status": "draft",
+  "style": "photo",
+  "cast": "하은: 40대 초반 한국 여성, 귀 아래까지 오는 단정한 검은 단발머리, 연한 청록색 카디건에 흰 블라우스. 민수: 40대 중반 한국 남성, 짧은 검은 머리(옆머리에 흰 머리 조금), 감색 재킷에 흰 셔츠. 같은 문화센터에서 알게 된 사이(존댓말, 해요체). 베트남어 호칭: 서로 tôi / anh Min-su / chị Ha-eun.",
+  "topic": {
+    "ko": "책 빌려주기",
+    "en": "Lending a book",
+    "vi": "Cho mượn sách"
+  },
+  "scene": "문화센터 로비 (다음 날 아침)",
+  "characters": [
+    {
+      "id": "haeun",
+      "name": "하은",
+      "color": "#d64b72",
+      "voice": "Kore"
+    },
+    {
+      "id": "minsu",
+      "name": "민수",
+      "color": "#3f6fd1",
+      "voice": "Charon"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "minsu",
+      "shot": "shotB.png",
+      "emotion": "cheerful, handing over the book",
+      "emotion_ko": "밝게 책을 건네듯",
+      "ko": "하은 씨, 여기요. 어제 말한 책이에요.",
+      "en": "Ha-eun, here you go. This is the book I mentioned yesterday.",
+      "vi": "Chị Ha-eun, đây này. Cuốn sách tôi nói hôm qua đây.",
+      "vi_back_ko": "하은 씨, 여기 있어요. 어제 말씀드렸던 책이에요."
+    },
+    {
+      "speaker": "haeun",
+      "shot": "shotC.png",
+      "emotion": "delighted and touched",
+      "emotion_ko": "기쁘고 감동하며",
+      "ko": "와, 진짜 가져오셨네요. 고마워요.",
+      "en": "Wow, you really brought it. Thank you.",
+      "vi": "Ôi, anh mang đến thật rồi. Cảm ơn anh.",
+      "vi_back_ko": "아, 정말 가져다주셨네요. 고마워요."
+    },
+    {
+      "speaker": "minsu",
+      "shot": "shotB.png",
+      "emotion": "slightly shy, checking",
+      "emotion_ko": "조금 쑥스러워하며 확인하듯",
+      "ko": "제가 밑줄을 좀 쳤는데 괜찮아요?",
+      "en": "I underlined a few parts. Is that okay?",
+      "vi": "Tôi có gạch chân vài chỗ, không sao chứ?",
+      "vi_back_ko": "몇 군데 밑줄을 그었는데, 괜찮을까요?"
+    },
+    {
+      "speaker": "haeun",
+      "shot": "shotC.png",
+      "emotion": "warm and appreciative",
+      "emotion_ko": "따뜻하게 고마워하며",
+      "ko": "오히려 좋아요. 공부할 때 도움이 되겠어요.",
+      "en": "It's even better. It'll help me study.",
+      "vi": "Càng tốt chứ. Sẽ giúp ích cho việc học của tôi.",
+      "vi_back_ko": "그거 더 좋죠. 제 공부에 도움이 될 거예요."
+    },
+    {
+      "speaker": "minsu",
+      "shot": "shotB.png",
+      "emotion": "relaxed and generous",
+      "emotion_ko": "느긋하고 너그럽게",
+      "ko": "다 읽으면 천천히 돌려줘도 돼요.",
+      "en": "Once you've finished, feel free to take your time returning it.",
+      "vi": "Đọc xong chị cứ từ từ trả lại cũng được.",
+      "vi_back_ko": "다 읽으신 뒤에 천천히 돌려주셔도 괜찮아요."
+    },
+    {
+      "speaker": "haeun",
+      "shot": "shotA.png",
+      "emotion": "sincere and thankful",
+      "emotion_ko": "진심으로 고마워하며",
+      "ko": "네, 잘 읽고 돌려 드릴게요.",
+      "en": "Yes, I'll read it well and return it to you.",
+      "vi": "Vâng, tôi sẽ đọc kỹ rồi trả lại anh.",
+      "vi_back_ko": "네, 꼼꼼히 읽어보고 다시 돌려드리겠습니다."
+    }
+  ],
+  "shots": {
+    "shotA": "문화센터 로비. 민수가 하은에게 책을 건네고 하은이 두 손으로 받는 투샷",
+    "shotB": "민수 클로즈업. 책을 건네며 조금 쑥스러워하다가 너그럽게 웃는 표정",
+    "shotC": "하은 클로즈업. 기쁘고 감동하며 진심으로 고마워하는 표정"
+  },
+  "uploads": {}
+}

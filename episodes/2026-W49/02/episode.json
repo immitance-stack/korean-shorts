@@ -1,0 +1,84 @@
+{
+  "id": "2026-W49-02",
+  "status": "draft",
+  "style": "photo",
+  "cast": "하은: 40대 초반 한국 여성, 귀 아래까지 오는 단정한 검은 단발머리, 연한 청록색 카디건에 흰 블라우스. 민수: 40대 중반 한국 남성, 짧은 검은 머리(옆머리에 흰 머리 조금), 감색 재킷에 흰 셔츠. 같은 문화센터에서 알게 된 사이(존댓말, 해요체). 베트남어 호칭: 서로 tôi / anh Min-su / chị Ha-eun.",
+  "topic": {
+    "ko": "수강 신청 서두르기",
+    "en": "Signing up for a class",
+    "vi": "Đăng ký khóa học"
+  },
+  "scene": "문화센터 로비 소파",
+  "characters": [
+    {
+      "id": "haeun",
+      "name": "하은",
+      "color": "#d64b72",
+      "voice": "Kore"
+    },
+    {
+      "id": "minsu",
+      "name": "민수",
+      "color": "#3f6fd1",
+      "voice": "Charon"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "haeun",
+      "shot": "shotC.png",
+      "emotion": "curious, asking casually",
+      "emotion_ko": "궁금해하며 가볍게 묻듯",
+      "ko": "민수 씨, 이번에 인문학 강의 들을 거예요?",
+      "en": "Min-su, are you going to take the humanities course this time?",
+      "vi": "Anh Min-su, lần này anh có học khóa nhân văn không?",
+      "vi_back_ko": "민수 씨, 이번 학기에 인문학 강좌를 듣나요?"
+    },
+    {
+      "speaker": "minsu",
+      "shot": "shotB.png",
+      "emotion": "friendly and encouraging, a little urgent",
+      "emotion_ko": "다정하게 권하며 조금 급하게",
+      "ko": "저는 작년에 들었어요. 그 강의 인기가 많으니까 빨리 신청해야 할 거예요.",
+      "en": "I took it last year. It's very popular, so you'll need to sign up quickly.",
+      "vi": "Năm ngoái tôi đã học rồi. Khóa đó đông người đăng ký lắm, nên chị phải đăng ký sớm đấy.",
+      "vi_back_ko": "작년에 제가 수강했었어요. 그 강좌는 신청자가 정말 많으니, 서둘러 신청해야 해요."
+    },
+    {
+      "speaker": "haeun",
+      "shot": "shotC.png",
+      "emotion": "realizing and slightly anxious",
+      "emotion_ko": "깨닫고 조금 조급해하며",
+      "ko": "아, 네. 그럼 서둘러야겠네요.",
+      "en": "Oh, okay. Then I'd better hurry.",
+      "vi": "À, vâng. Vậy tôi phải nhanh lên thôi.",
+      "vi_back_ko": "아, 네. 그럼 서둘러야겠네요."
+    },
+    {
+      "speaker": "minsu",
+      "shot": "shotB.png",
+      "emotion": "helpful and calm",
+      "emotion_ko": "도와주듯 차분하게",
+      "ko": "신청은 홈페이지에서 하면 돼요.",
+      "en": "You can sign up on the website.",
+      "vi": "Chị đăng ký trên trang web là được.",
+      "vi_back_ko": "웹사이트에서 신청하시면 됩니다."
+    },
+    {
+      "speaker": "haeun",
+      "shot": "shotA.png",
+      "emotion": "grateful and determined",
+      "emotion_ko": "고마워하며 바로 해 볼 마음으로",
+      "ko": "고마워요. 지금 바로 신청해 볼게요.",
+      "en": "Thanks. I'll sign up right now.",
+      "vi": "Cảm ơn anh. Tôi sẽ đăng ký ngay bây giờ.",
+      "vi_back_ko": "고맙습니다. 지금 바로 등록하겠습니다."
+    }
+  ],
+  "shots": {
+    "shotA": "문화센터 로비 소파. 하은이 휴대폰(뒷면만 보임)을 들고 있고 민수가 옆에서 안내하는 투샷",
+    "shotB": "민수 클로즈업. 다정하게 권하며 조금 급해 보이는 표정",
+    "shotC": "하은 클로즈업. 서둘러야겠다고 깨닫고 조금 조급해하다가 고마워하는 표정"
+  },
+  "uploads": {}
+}
