@@ -1,6 +1,6 @@
 {
   "id": "2026-W49-01",
-  "status": "script_approved",
+  "status": "awaiting_approval",
   "style": "photo",
   "cast": "하은: 40대 초반 한국 여성, 귀 아래까지 오는 단정한 검은 단발머리, 연한 청록색 카디건에 흰 블라우스. 민수: 40대 중반 한국 남성, 짧은 검은 머리(옆머리에 흰 머리 조금), 감색 재킷에 흰 셔츠. 같은 문화센터에서 알게 된 사이(존댓말, 해요체). 베트남어 호칭: 서로 tôi / anh Min-su / chị Ha-eun.",
   "topic": {
@@ -81,5 +81,19 @@
     "shotC": "하은 클로즈업. 아직 잘 모르겠다며 망설이고 생각에 잠긴 표정"
   },
   "uploads": {},
-  "publish_date": "2026-12-02"
+  "publish_date": "2026-12-02",
+  "youtube": {
+    "en": {
+      "title": "Korean Conversation: Looking at a New Course Notice 📋 #shorts",
+      "description": "Today's Korean: 강의 안내문 보기 (Looking at the course notice)\n\n하은: 민수 씨, 문화센터에서 새 강의 안내문이 나왔어요.\n민수: 벌써 나왔어요? 어떤 강의가 있어요?\n하은: 인문학이랑 요가, 사진 수업이 있어요.\n민수: 저는 사진 수업이 재미있어 보여요. 하은 씨는요?\n하은: 저는 아직 잘 모르겠어요. 천천히 생각해 볼게요.\n\nListen, then repeat slowly! #LearnKorean #KoreanConversation #Korean #shorts\n\nVoices and images were created with AI."
+    },
+    "vi": {
+      "title": "Hội thoại tiếng Hàn: Xem thông báo khóa học mới 📋 #shorts",
+      "description": "Tiếng Hàn hôm nay: 강의 안내문 보기 (Xem thông báo khóa học)\n\n하은: 민수 씨, 문화센터에서 새 강의 안내문이 나왔어요.\n민수: 벌써 나왔어요? 어떤 강의가 있어요?\n하은: 인문학이랑 요가, 사진 수업이 있어요.\n민수: 저는 사진 수업이 재미있어 보여요. 하은 씨는요?\n하은: 저는 아직 잘 모르겠어요. 천천히 생각해 볼게요.\n\nNghe rồi nói theo nhé! #HocTiengHan #TiengHan #shorts\n\nGiọng nói và hình ảnh được tạo bằng AI."
+    }
+  },
+  "tiktok_vi": {
+    "caption": "Tiếng Hàn: Xem thông báo khóa học mới 📋 Nghe rồi nói theo nhé! #hoctienghan #tienghan #tienghangiaotiep #korean"
+  },
+  "production_note": "2·4번 문장은 감정 음성 대신 기본 음성 사용(받아쓰기에서 '와,' 추가·이름 오인식)"
 }
