@@ -1,6 +1,6 @@
 {
   "id": "2026-W49-01",
-  "status": "awaiting_approval",
+  "status": "uploaded",
   "style": "photo",
   "cast": "하은: 40대 초반 한국 여성, 귀 아래까지 오는 단정한 검은 단발머리, 연한 청록색 카디건에 흰 블라우스. 민수: 30대 후반 한국 남성, 숱 많은 단정한 검은 머리(흰 머리 없음), 감색 재킷에 흰 셔츠. 같은 문화센터에서 알게 된 사이(존댓말, 해요체). 베트남어 호칭: 서로 tôi / anh Min-su / chị Ha-eun.",
   "topic": {
@@ -80,7 +80,11 @@
     "shotB": "민수 클로즈업. 사진 수업이 재미있어 보인다며 편안하게 웃는 표정",
     "shotC": "하은 클로즈업. 아직 잘 모르겠다며 망설이고 생각에 잠긴 표정"
   },
-  "uploads": {},
+  "uploads": {
+    "youtube_en": "https://www.youtube.com/watch?v=0UQAmMhx9r4",
+    "youtube_vi": "https://www.youtube.com/watch?v=k0cB_K9Cjfg",
+    "uploaded_at": "2026-12-02T18:35+09:00"
+  },
   "publish_date": "2026-12-02",
   "youtube": {
     "en": {
