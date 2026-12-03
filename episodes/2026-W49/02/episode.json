@@ -1,6 +1,6 @@
 {
   "id": "2026-W49-02",
-  "status": "script_approved",
+  "status": "awaiting_approval",
   "style": "photo",
   "cast": "하은: 40대 초반 한국 여성, 귀 아래까지 오는 단정한 검은 단발머리, 연한 청록색 카디건에 흰 블라우스. 민수: 30대 후반 한국 남성, 숱 많은 단정한 검은 머리(흰 머리 없음), 감색 재킷에 흰 셔츠. 같은 문화센터에서 알게 된 사이(존댓말, 해요체). 베트남어 호칭: 서로 tôi / anh Min-su / chị Ha-eun.",
   "topic": {
@@ -81,5 +81,19 @@
     "shotC": "하은 클로즈업. 서둘러야겠다고 깨닫고 조금 조급해하다가 고마워하는 표정"
   },
   "uploads": {},
-  "publish_date": "2026-12-03"
+  "publish_date": "2026-12-03",
+  "youtube": {
+    "en": {
+      "title": "Korean Conversation: Sign Up Quickly for the Class! ✍️ #shorts",
+      "description": "Today's Korean: 수강 신청 서두르기 (Signing up for a class)\n\n하은: 민수 씨, 이번에 인문학 강의 들을 거예요?\n민수: 저는 작년에 들었어요. 그 강의 인기가 많으니까 빨리 신청해야 할 거예요.\n하은: 아, 네. 그럼 서둘러야겠네요.\n민수: 신청은 홈페이지에서 하면 돼요.\n하은: 고마워요. 지금 바로 신청해 볼게요.\n\nListen, then repeat slowly! #LearnKorean #KoreanConversation #Korean #shorts\n\nVoices and images were created with AI."
+    },
+    "vi": {
+      "title": "Hội thoại tiếng Hàn: Nhanh tay đăng ký khóa học! ✍️ #shorts",
+      "description": "Tiếng Hàn hôm nay: 수강 신청 서두르기 (Đăng ký khóa học)\n\n하은: 민수 씨, 이번에 인문학 강의 들을 거예요?\n민수: 저는 작년에 들었어요. 그 강의 인기가 많으니까 빨리 신청해야 할 거예요.\n하은: 아, 네. 그럼 서둘러야겠네요.\n민수: 신청은 홈페이지에서 하면 돼요.\n하은: 고마워요. 지금 바로 신청해 볼게요.\n\nNghe rồi nói theo nhé! #HocTiengHan #TiengHan #shorts\n\nGiọng nói và hình ảnh được tạo bằng AI."
+    }
+  },
+  "tiktok_vi": {
+    "caption": "Tiếng Hàn: Nhanh tay đăng ký khóa học! ✍️ Nghe rồi nói theo nhé! #hoctienghan #tienghan #tienghangiaotiep #korean"
+  },
+  "production_note": "Gemini 무료 한도(429)로 받아쓰기 검사를 못 함. 기본보다 긴 1번 문장은 기본 음성으로 교체. 감정 음성은 2번 문장만 사용(제작 시 영어 없음 확인됨, 기본보다 짧음)."
 }
