@@ -1,6 +1,6 @@
 {
   "id": "2026-W49-03",
-  "status": "script_approved",
+  "status": "awaiting_approval",
   "style": "photo",
   "cast": "하은: 40대 초반 한국 여성, 귀 아래까지 오는 단정한 검은 단발머리, 연한 청록색 카디건에 흰 블라우스. 민수: 30대 후반 한국 남성, 숱 많은 단정한 검은 머리(흰 머리 없음), 감색 재킷에 흰 셔츠. 같은 문화센터에서 알게 된 사이(존댓말, 해요체). 베트남어 호칭: 서로 tôi / anh Min-su / chị Ha-eun.",
   "topic": {
@@ -81,5 +81,19 @@
     "shotC": "하은 클로즈업. 교재가 궁금해 의아해하다가 뜻밖의 도움에 기뻐하는 표정"
   },
   "uploads": {},
-  "publish_date": "2026-12-04"
+  "publish_date": "2026-12-04",
+  "youtube": {
+    "en": {
+      "title": "Korean Conversation: What's the Textbook? 📚 #shorts",
+      "description": "Today's Korean: 교재 물어보기 (Asking about the textbook)\n\n민수: 하은 씨, 강의 신청은 잘 했어요?\n하은: 네, 했어요. 그런데 교재는 뭐예요? 홈페이지에 나와 있지 않더라고요.\n민수: 그래요? 저한테 그 책이 있으니까 내일 갖다 줄게요.\n하은: 정말요? 책을 사려고 했는데 잘됐네요.\n민수: 별말씀을요. 같이 공부하게 됐잖아요.\n\nListen, then repeat slowly! #LearnKorean #KoreanConversation #Korean #shorts\n\nVoices and images were created with AI."
+    },
+    "vi": {
+      "title": "Hội thoại tiếng Hàn: Giáo trình là sách gì? 📚 #shorts",
+      "description": "Tiếng Hàn hôm nay: 교재 물어보기 (Hỏi về giáo trình)\n\n민수: 하은 씨, 강의 신청은 잘 했어요?\n하은: 네, 했어요. 그런데 교재는 뭐예요? 홈페이지에 나와 있지 않더라고요.\n민수: 그래요? 저한테 그 책이 있으니까 내일 갖다 줄게요.\n하은: 정말요? 책을 사려고 했는데 잘됐네요.\n민수: 별말씀을요. 같이 공부하게 됐잖아요.\n\nNghe rồi nói theo nhé! #HocTiengHan #TiengHan #shorts\n\nGiọng nói và hình ảnh được tạo bằng AI."
+    }
+  },
+  "tiktok_vi": {
+    "caption": "Tiếng Hàn: Giáo trình là sách gì? 📚 Nghe rồi nói theo nhé! #hoctienghan #tienghan #tienghangiaotiep #korean"
+  },
+  "production_note": "받아쓰기 검사 완료. 1번 문장은 이름 '하은'이 틀리게 들려 여러 번 다시 만들어 가장 정확한 기본 음성 사용(받아쓰기상 '허은/하운'으로 들릴 수 있음). 2~4번 감정 음성 확인됨, 5번은 기본 음성."
 }
