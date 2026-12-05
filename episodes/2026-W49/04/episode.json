@@ -1,6 +1,6 @@
 {
   "id": "2026-W49-04",
-  "status": "script_approved",
+  "status": "awaiting_approval",
   "style": "photo",
   "cast": "하은: 40대 초반 한국 여성, 귀 아래까지 오는 단정한 검은 단발머리, 연한 청록색 카디건에 흰 블라우스. 민수: 30대 후반 한국 남성, 숱 많은 단정한 검은 머리(흰 머리 없음), 감색 재킷에 흰 셔츠. 같은 문화센터에서 알게 된 사이(존댓말, 해요체). 베트남어 호칭: 서로 tôi / anh Min-su / chị Ha-eun.",
   "topic": {
@@ -104,5 +104,6 @@
   },
   "tiktok_vi": {
     "caption": "Tiếng Hàn: Cho mượn sách 📖 Nghe rồi nói theo nhé! #hoctienghan #tienghan #tienghangiaotiep #korean"
-  }
+  },
+  "production_note": "받아쓰기 검사 완료. 1번 문장 '하은 씨'는 후보 여러 개 중 가장 정확한 음성 사용(합친 음성 받아쓰기에서는 '은 씨/훈 씨'로 흔들려 들릴 수 있음). 감정 음성은 2·4·5번(4·5번 문장), 나머지는 기본 음성."
 }
