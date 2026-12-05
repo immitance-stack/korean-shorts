@@ -69,20 +69,20 @@
       "shot": "shotB.png",
       "emotion": "relaxed and generous",
       "emotion_ko": "느긋하고 너그럽게",
-      "ko": "다 읽으면 천천히 돌려줘도 돼요.",
-      "en": "Once you've finished, feel free to take your time returning it.",
-      "vi": "Đọc xong chị cứ từ từ trả lại cũng được.",
-      "vi_back_ko": "다 읽으신 뒤에 천천히 돌려주셔도 괜찮아요."
+      "ko": "강의가 끝나면 천천히 돌려줘도 돼요.",
+      "en": "Once the course is over, feel free to take your time returning it.",
+      "vi": "Khi khóa học kết thúc, chị cứ từ từ trả lại cũng được.",
+      "vi_back_ko": "강좌가 끝나면 천천히 돌려주셔도 됩니다."
     },
     {
       "speaker": "haeun",
       "shot": "shotA.png",
       "emotion": "sincere and thankful",
       "emotion_ko": "진심으로 고마워하며",
-      "ko": "네, 잘 읽고 돌려 드릴게요.",
-      "en": "Yes, I'll read it well and return it to you.",
-      "vi": "Vâng, tôi sẽ đọc kỹ rồi trả lại anh.",
-      "vi_back_ko": "네, 꼼꼼히 읽어보고 다시 돌려드리겠습니다."
+      "ko": "네, 강의 끝나면 꼭 돌려 드릴게요.",
+      "en": "Yes, I'll be sure to return it to you when the course is over.",
+      "vi": "Vâng, khi khóa học kết thúc, tôi nhất định sẽ trả lại anh.",
+      "vi_back_ko": "네, 강좌가 끝나면 꼭 돌려드리겠습니다."
     }
   ],
   "shots": {
@@ -95,11 +95,11 @@
   "youtube": {
     "en": {
       "title": "Korean Conversation: Lending a Book 📖 #shorts",
-      "description": "Today's Korean: 책 빌려주기 (Lending a book)\n\n민수: 하은 씨, 여기요. 어제 말한 책이에요.\n하은: 와, 진짜 가져오셨네요. 고마워요.\n민수: 제가 밑줄을 좀 쳤는데 괜찮아요?\n하은: 오히려 좋아요. 공부할 때 도움이 되겠어요.\n민수: 다 읽으면 천천히 돌려줘도 돼요.\n하은: 네, 잘 읽고 돌려 드릴게요.\n\nListen, then repeat slowly! #LearnKorean #KoreanConversation #Korean #shorts\n\nVoices and images were created with AI."
+      "description": "Today's Korean: 책 빌려주기 (Lending a book)\n\n민수: 하은 씨, 여기요. 어제 말한 책이에요.\n하은: 와, 진짜 가져오셨네요. 고마워요.\n민수: 제가 밑줄을 좀 쳤는데 괜찮아요?\n하은: 오히려 좋아요. 공부할 때 도움이 되겠어요.\n민수: 강의가 끝나면 천천히 돌려줘도 돼요.\n하은: 네, 강의 끝나면 꼭 돌려 드릴게요.\n\nListen, then repeat slowly! #LearnKorean #KoreanConversation #Korean #shorts\n\nVoices and images were created with AI."
     },
     "vi": {
       "title": "Hội thoại tiếng Hàn: Cho mượn sách 📖 #shorts",
-      "description": "Tiếng Hàn hôm nay: 책 빌려주기 (Cho mượn sách)\n\n민수: 하은 씨, 여기요. 어제 말한 책이에요.\n하은: 와, 진짜 가져오셨네요. 고마워요.\n민수: 제가 밑줄을 좀 쳤는데 괜찮아요?\n하은: 오히려 좋아요. 공부할 때 도움이 되겠어요.\n민수: 다 읽으면 천천히 돌려줘도 돼요.\n하은: 네, 잘 읽고 돌려 드릴게요.\n\nNghe rồi nói theo nhé! #HocTiengHan #TiengHan #shorts\n\nGiọng nói và hình ảnh được tạo bằng AI."
+      "description": "Tiếng Hàn hôm nay: 책 빌려주기 (Cho mượn sách)\n\n민수: 하은 씨, 여기요. 어제 말한 책이에요.\n하은: 와, 진짜 가져오셨네요. 고마워요.\n민수: 제가 밑줄을 좀 쳤는데 괜찮아요?\n하은: 오히려 좋아요. 공부할 때 도움이 되겠어요.\n민수: 강의가 끝나면 천천히 돌려줘도 돼요.\n하은: 네, 강의 끝나면 꼭 돌려 드릴게요.\n\nNghe rồi nói theo nhé! #HocTiengHan #TiengHan #shorts\n\nGiọng nói và hình ảnh được tạo bằng AI."
     }
   },
   "tiktok_vi": {
