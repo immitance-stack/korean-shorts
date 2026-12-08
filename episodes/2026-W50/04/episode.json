@@ -1,0 +1,97 @@
+{
+  "id": "2026-W50-04",
+  "status": "draft",
+  "style": "photo",
+  "cast": "강 선생님: 30대 후반 한국 여성 교사, 어깨선 길이의 매끈한 검은 머리를 낮게 하나로 묶음, 베이지색 블라우스에 연한 회색 재킷. 박 선생님: 30대 후반~40대 초반 한국 남성 교사, 짧고 단정한 숱 많은 검은 머리(흰 머리 없음), 연한 하늘색 셔츠에 회색 니트 조끼. 같은 학교 동료 교사(존댓말, 해요체). 베트남어 호칭: 서로 tôi / thầy Park(박 선생님) / cô Kang(강 선생님).",
+  "topic": {
+    "ko": "일정 확인하기",
+    "en": "Checking the schedule",
+    "vi": "Kiểm tra lịch trình"
+  },
+  "scene": "학교 교무실 책상 (오후)",
+  "characters": [
+    {
+      "id": "kang",
+      "name": "강 선생님",
+      "color": "#d64b72",
+      "voice": "Kore"
+    },
+    {
+      "id": "park",
+      "name": "박 선생님",
+      "color": "#3f6fd1",
+      "voice": "Charon"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "park",
+      "shot": "shotB.png",
+      "emotion": "polite and a little nervous, asking for a review",
+      "emotion_ko": "정중하고 조금 긴장하며 검토를 부탁하며",
+      "ko": "강 선생님, 현장학습 일정을 짰는데 한번 봐 주시겠어요?",
+      "en": "Ms. Kang, I've put together the field trip schedule. Could you take a look?",
+      "vi": "Cô Kang, tôi đã lên lịch cho chuyến tham quan rồi, cô xem giúp tôi một chút được không?",
+      "vi_back_ko": "강 선생님, 견학 일정을 잡았는데, 좀 확인해 주실 수 있나요?"
+    },
+    {
+      "speaker": "kang",
+      "shot": "shotC.png",
+      "emotion": "attentive, reading as she speaks",
+      "emotion_ko": "집중해서 읽으며",
+      "ko": "네, 볼게요. 아침 아홉 시에 출발하네요.",
+      "en": "Sure, I'll take a look. We leave at nine in the morning.",
+      "vi": "Vâng, để tôi xem. 9 giờ sáng xuất phát nhỉ.",
+      "vi_back_ko": "네, 한번 볼게요. 오전 9시에 출발하는 거군요."
+    },
+    {
+      "speaker": "park",
+      "shot": "shotB.png",
+      "emotion": "explaining the plan, confident and organized",
+      "emotion_ko": "계획을 설명하며 자신 있고 차분하게",
+      "ko": "체험은 두 시간쯤 걸리고, 점심은 학생들이 도시락을 가져오게 하려고요.",
+      "en": "The activity takes about two hours, and I'm planning to have the students bring packed lunches.",
+      "vi": "Phần trải nghiệm mất khoảng hai tiếng, còn bữa trưa tôi định cho các em mang cơm hộp.",
+      "vi_back_ko": "체험 프로그램은 약 2시간 정도 소요되며, 점심은 아이들에게 도시락을 챙겨주려고 합니다."
+    },
+    {
+      "speaker": "kang",
+      "shot": "shotC.png",
+      "emotion": "approving, thinking of the next task",
+      "emotion_ko": "좋다고 하며 다음 일을 생각하며",
+      "ko": "좋아요. 학부모님께 보낼 안내문도 필요하겠네요.",
+      "en": "Good. We'll need a notice to send to the parents too.",
+      "vi": "Được đấy. Chắc cũng cần thông báo gửi cho phụ huynh nữa.",
+      "vi_back_ko": "좋아요. 학부모님들께도 안내를 보내야 할 것 같네요."
+    },
+    {
+      "speaker": "park",
+      "shot": "shotA.png",
+      "emotion": "willing and reliable",
+      "emotion_ko": "선뜻 맡겠다는 듯 믿음직하게",
+      "ko": "안내문은 제가 만들어 볼게요.",
+      "en": "I'll write the notice.",
+      "vi": "Tôi sẽ tự soạn thông báo gửi phụ huynh.",
+      "vi_back_ko": "학부모님께 보내드릴 공지문을 직접 작성하겠습니다."
+    }
+  ],
+  "shots": {
+    "shotA": "교무실 책상에서 서류를 함께 보며 이야기하는 박 선생님과 강 선생님 투샷",
+    "shotB": "박 선생님 클로즈업. 계획을 설명하며 믿음직하게 맡겠다는 표정",
+    "shotC": "강 선생님 클로즈업. 집중해서 읽다가 좋다고 하는 표정"
+  },
+  "uploads": {},
+  "youtube": {
+    "en": {
+      "title": "Korean Conversation: Checking the Schedule 🗓️ #shorts",
+      "description": "Today's Korean: 일정 확인하기 (Checking the schedule)\n\n박 선생님: 강 선생님, 현장학습 일정을 짰는데 한번 봐 주시겠어요?\n강 선생님: 네, 볼게요. 아침 아홉 시에 출발하네요.\n박 선생님: 체험은 두 시간쯤 걸리고, 점심은 학생들이 도시락을 가져오게 하려고요.\n강 선생님: 좋아요. 학부모님께 보낼 안내문도 필요하겠네요.\n박 선생님: 안내문은 제가 만들어 볼게요.\n\nListen, then repeat slowly! #LearnKorean #KoreanConversation #Korean #shorts\n\nVoices and images were created with AI."
+    },
+    "vi": {
+      "title": "Hội thoại tiếng Hàn: Kiểm tra lịch trình 🗓️ #shorts",
+      "description": "Tiếng Hàn hôm nay: 일정 확인하기 (Kiểm tra lịch trình)\n\n박 선생님: 강 선생님, 현장학습 일정을 짰는데 한번 봐 주시겠어요?\n강 선생님: 네, 볼게요. 아침 아홉 시에 출발하네요.\n박 선생님: 체험은 두 시간쯤 걸리고, 점심은 학생들이 도시락을 가져오게 하려고요.\n강 선생님: 좋아요. 학부모님께 보낼 안내문도 필요하겠네요.\n박 선생님: 안내문은 제가 만들어 볼게요.\n\nNghe rồi nói theo nhé! #HocTiengHan #TiengHan #shorts\n\nGiọng nói và hình ảnh được tạo bằng AI."
+    }
+  },
+  "tiktok_vi": {
+    "caption": "Tiếng Hàn: Kiểm tra lịch trình chuyến đi 🗓️ Nghe rồi nói theo nhé! #hoctienghan #tienghan #tienghangiaotiep #korean"
+  }
+}

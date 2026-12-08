@@ -1,0 +1,97 @@
+{
+  "id": "2026-W50-03",
+  "status": "draft",
+  "style": "photo",
+  "cast": "강 선생님: 30대 후반 한국 여성 교사, 어깨선 길이의 매끈한 검은 머리를 낮게 하나로 묶음, 베이지색 블라우스에 연한 회색 재킷. 박 선생님: 30대 후반~40대 초반 한국 남성 교사, 짧고 단정한 숱 많은 검은 머리(흰 머리 없음), 연한 하늘색 셔츠에 회색 니트 조끼. 같은 학교 동료 교사(존댓말, 해요체). 베트남어 호칭: 서로 tôi / thầy Park(박 선생님) / cô Kang(강 선생님).",
+  "topic": {
+    "ko": "위치와 버스 알아보기",
+    "en": "Checking the location and buses",
+    "vi": "Tìm hiểu vị trí và xe buýt"
+  },
+  "scene": "학교 복도 창가 (오후)",
+  "characters": [
+    {
+      "id": "kang",
+      "name": "강 선생님",
+      "color": "#d64b72",
+      "voice": "Kore"
+    },
+    {
+      "id": "park",
+      "name": "박 선생님",
+      "color": "#3f6fd1",
+      "voice": "Charon"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "kang",
+      "shot": "shotC.png",
+      "emotion": "calm and efficient, reporting what she found",
+      "emotion_ko": "차분하고 일 잘하는 듯, 알아 온 것을 보고하며",
+      "ko": "박 선생님, 체험관 위치를 알아봤어요. 학교에서 버스로 30분쯤 걸려요.",
+      "en": "Mr. Park, I looked up the center's location. It takes about 30 minutes from school by bus.",
+      "vi": "Thầy Park, tôi đã tìm hiểu vị trí trung tâm rồi. Từ trường đi xe buýt mất khoảng 30 phút.",
+      "vi_back_ko": "박 선생님, 센터 위치를 확인해 봤습니다. 학교에서 버스로 약 30분 정도 걸립니다."
+    },
+    {
+      "speaker": "park",
+      "shot": "shotB.png",
+      "emotion": "pleasantly surprised, thinking ahead",
+      "emotion_ko": "조금 놀라며 앞일을 생각하며",
+      "ko": "생각보다 가깝네요. 버스는 몇 대 필요할까요?",
+      "en": "That's closer than I thought. How many buses will we need?",
+      "vi": "Gần hơn tôi tưởng. Mình cần mấy chiếc xe buýt nhỉ?",
+      "vi_back_ko": "생각보다 가까웠네. 버스가 몇 대나 필요할까?"
+    },
+    {
+      "speaker": "kang",
+      "shot": "shotC.png",
+      "emotion": "calm and sure, doing the math",
+      "emotion_ko": "차분하고 확신 있게, 계산해 보며",
+      "ko": "학생이 60명 정도니까 두 대면 될 거예요.",
+      "en": "There are about 60 students, so two should be enough.",
+      "vi": "Có khoảng 60 học sinh nên hai chiếc là đủ.",
+      "vi_back_ko": "학생이 약 60명 정도 되니 두 대면 충분합니다."
+    },
+    {
+      "speaker": "park",
+      "shot": "shotB.png",
+      "emotion": "reassured and willing, taking on the task",
+      "emotion_ko": "안심하며 선뜻 맡겠다는 듯",
+      "ko": "알겠어요. 그럼 버스는 제가 예약할게요.",
+      "en": "Got it. Then I'll book the buses.",
+      "vi": "Tôi hiểu rồi. Vậy tôi sẽ đặt xe buýt.",
+      "vi_back_ko": "알겠습니다. 그럼 버스를 예약하겠습니다."
+    },
+    {
+      "speaker": "kang",
+      "shot": "shotA.png",
+      "emotion": "relieved and grateful",
+      "emotion_ko": "안심하며 고마운 듯",
+      "ko": "네, 부탁드려요.",
+      "en": "Yes, please.",
+      "vi": "Vâng, nhờ thầy nhé.",
+      "vi_back_ko": "네, 선생님, 잘 부탁드립니다."
+    }
+  ],
+  "shots": {
+    "shotA": "학교 복도 창가. 박 선생님과 강 선생님이 서서 이야기하는 투샷",
+    "shotB": "박 선생님 클로즈업. 조금 놀라다가 안심하고 선뜻 맡는 표정",
+    "shotC": "강 선생님 클로즈업. 알아 온 것을 차분하게 보고하는 표정"
+  },
+  "uploads": {},
+  "youtube": {
+    "en": {
+      "title": "Korean Conversation: Booking the Bus 🚌 #shorts",
+      "description": "Today's Korean: 위치와 버스 알아보기 (Checking the location and buses)\n\n강 선생님: 박 선생님, 체험관 위치를 알아봤어요. 학교에서 버스로 30분쯤 걸려요.\n박 선생님: 생각보다 가깝네요. 버스는 몇 대 필요할까요?\n강 선생님: 학생이 60명 정도니까 두 대면 될 거예요.\n박 선생님: 알겠어요. 그럼 버스는 제가 예약할게요.\n강 선생님: 네, 부탁드려요.\n\nListen, then repeat slowly! #LearnKorean #KoreanConversation #Korean #shorts\n\nVoices and images were created with AI."
+    },
+    "vi": {
+      "title": "Hội thoại tiếng Hàn: Đặt xe buýt 🚌 #shorts",
+      "description": "Tiếng Hàn hôm nay: 위치와 버스 알아보기 (Tìm hiểu vị trí và xe buýt)\n\n강 선생님: 박 선생님, 체험관 위치를 알아봤어요. 학교에서 버스로 30분쯤 걸려요.\n박 선생님: 생각보다 가깝네요. 버스는 몇 대 필요할까요?\n강 선생님: 학생이 60명 정도니까 두 대면 될 거예요.\n박 선생님: 알겠어요. 그럼 버스는 제가 예약할게요.\n강 선생님: 네, 부탁드려요.\n\nNghe rồi nói theo nhé! #HocTiengHan #TiengHan #shorts\n\nGiọng nói và hình ảnh được tạo bằng AI."
+    }
+  },
+  "tiktok_vi": {
+    "caption": "Tiếng Hàn: Đặt xe buýt cho chuyến đi 🚌 Nghe rồi nói theo nhé! #hoctienghan #tienghan #tienghangiaotiep #korean"
+  }
+}

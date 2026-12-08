@@ -1,0 +1,97 @@
+{
+  "id": "2026-W50-01",
+  "status": "draft",
+  "style": "photo",
+  "cast": "강 선생님: 30대 후반 한국 여성 교사, 어깨선 길이의 매끈한 검은 머리를 낮게 하나로 묶음, 베이지색 블라우스에 연한 회색 재킷. 박 선생님: 30대 후반~40대 초반 한국 남성 교사, 짧고 단정한 숱 많은 검은 머리(흰 머리 없음), 연한 하늘색 셔츠에 회색 니트 조끼. 같은 학교 동료 교사(존댓말, 해요체). 베트남어 호칭: 서로 tôi / thầy Park(박 선생님) / cô Kang(강 선생님).",
+  "topic": {
+    "ko": "현장학습 준비 시작하기",
+    "en": "Starting field trip planning",
+    "vi": "Bắt đầu chuẩn bị chuyến đi thực tế"
+  },
+  "scene": "학교 교무실 (아침)",
+  "characters": [
+    {
+      "id": "kang",
+      "name": "강 선생님",
+      "color": "#d64b72",
+      "voice": "Kore"
+    },
+    {
+      "id": "park",
+      "name": "박 선생님",
+      "color": "#3f6fd1",
+      "voice": "Charon"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "park",
+      "shot": "shotB.png",
+      "emotion": "friendly, casually and a little tentatively bringing up a task",
+      "emotion_ko": "친근하게, 조금 조심스럽게 일 얘기를 꺼내며",
+      "ko": "강 선생님, 다음 달에 현장학습 가는 거 알고 계시죠?",
+      "en": "Ms. Kang, you know we're going on a field trip next month, right?",
+      "vi": "Cô Kang, cô biết tháng sau chúng ta đi tham quan thực tế chứ?",
+      "vi_back_ko": "강 선생님, 다음 달에 현장 견학을 간다는 거 아시죠?"
+    },
+    {
+      "speaker": "kang",
+      "shot": "shotC.png",
+      "emotion": "calm and cooperative, slightly thoughtful",
+      "emotion_ko": "차분하고 협조적으로, 살짝 생각하며",
+      "ko": "네, 들었어요. 그런데 아직 장소를 못 정했죠?",
+      "en": "Yes, I heard. But we haven't picked a place yet, have we?",
+      "vi": "Vâng, tôi có nghe rồi. Nhưng chúng ta vẫn chưa chọn được địa điểm nhỉ?",
+      "vi_back_ko": "네, 들었습니다. 하지만 아직 장소를 정하지 못했죠?"
+    },
+    {
+      "speaker": "park",
+      "shot": "shotB.png",
+      "emotion": "a little worried but hopeful",
+      "emotion_ko": "조금 걱정스럽지만 기대하며",
+      "ko": "맞아요. 학생들이 재미있어할 만한 곳이면 좋겠어요.",
+      "en": "That's right. I hope it's somewhere the students will enjoy.",
+      "vi": "Đúng vậy. Tôi mong đó là nơi các em học sinh thấy thú vị.",
+      "vi_back_ko": "맞아요. 학생들이 그곳에서 재미를 느낄 수 있기를 바랍니다."
+    },
+    {
+      "speaker": "kang",
+      "shot": "shotC.png",
+      "emotion": "warm and encouraging, suggesting a plan",
+      "emotion_ko": "따뜻하게 격려하듯 계획을 제안하며",
+      "ko": "그럼 같이 생각해 봐요. 내일까지 아이디어를 모아 볼까요?",
+      "en": "Then let's think about it together. Shall we gather ideas by tomorrow?",
+      "vi": "Vậy thì chúng ta cùng nghĩ nhé. Đến mai mình thu thập ý tưởng nhé?",
+      "vi_back_ko": "그럼 우리 함께 생각해 봅시다. 내일까지 아이디어를 모아 볼까요?"
+    },
+    {
+      "speaker": "park",
+      "shot": "shotA.png",
+      "emotion": "relieved and motivated",
+      "emotion_ko": "마음이 놓이고 의욕적으로",
+      "ko": "좋아요. 저도 몇 군데 찾아볼게요.",
+      "en": "Sounds good. I'll look up a few places too.",
+      "vi": "Được. Tôi cũng sẽ tìm hiểu vài nơi.",
+      "vi_back_ko": "알겠습니다. 저도 몇 군데 알아볼게요."
+    }
+  ],
+  "shots": {
+    "shotA": "교무실 책상 옆. 박 선생님과 강 선생님이 서서 이야기하는 투샷",
+    "shotB": "박 선생님 클로즈업. 조심스럽게 일 얘기를 꺼내다가 안심하는 표정",
+    "shotC": "강 선생님 클로즈업. 차분하고 협조적이며 따뜻하게 제안하는 표정"
+  },
+  "uploads": {},
+  "youtube": {
+    "en": {
+      "title": "Korean Conversation: Starting a Field Trip Plan 🚌 #shorts",
+      "description": "Today's Korean: 현장학습 준비 시작하기 (Starting field trip planning)\n\n박 선생님: 강 선생님, 다음 달에 현장학습 가는 거 알고 계시죠?\n강 선생님: 네, 들었어요. 그런데 아직 장소를 못 정했죠?\n박 선생님: 맞아요. 학생들이 재미있어할 만한 곳이면 좋겠어요.\n강 선생님: 그럼 같이 생각해 봐요. 내일까지 아이디어를 모아 볼까요?\n박 선생님: 좋아요. 저도 몇 군데 찾아볼게요.\n\nListen, then repeat slowly! #LearnKorean #KoreanConversation #Korean #shorts\n\nVoices and images were created with AI."
+    },
+    "vi": {
+      "title": "Hội thoại tiếng Hàn: Bắt đầu kế hoạch đi thực tế 🚌 #shorts",
+      "description": "Tiếng Hàn hôm nay: 현장학습 준비 시작하기 (Bắt đầu chuẩn bị chuyến đi thực tế)\n\n박 선생님: 강 선생님, 다음 달에 현장학습 가는 거 알고 계시죠?\n강 선생님: 네, 들었어요. 그런데 아직 장소를 못 정했죠?\n박 선생님: 맞아요. 학생들이 재미있어할 만한 곳이면 좋겠어요.\n강 선생님: 그럼 같이 생각해 봐요. 내일까지 아이디어를 모아 볼까요?\n박 선생님: 좋아요. 저도 몇 군데 찾아볼게요.\n\nNghe rồi nói theo nhé! #HocTiengHan #TiengHan #shorts\n\nGiọng nói và hình ảnh được tạo bằng AI."
+    }
+  },
+  "tiktok_vi": {
+    "caption": "Tiếng Hàn: Bắt đầu kế hoạch đi thực tế 🚌 Nghe rồi nói theo nhé! #hoctienghan #tienghan #tienghangiaotiep #korean"
+  }
+}
