@@ -1,6 +1,6 @@
 {
   "id": "2026-W50-02",
-  "status": "awaiting_approval",
+  "status": "uploaded",
   "style": "photo",
   "cast": "강 선생님: 30대 후반 한국 여성 교사, 어깨선 길이의 매끈한 검은 머리를 낮게 하나로 묶음, 베이지색 블라우스에 연한 회색 재킷. 박 선생님: 30대 후반~40대 초반 한국 남성 교사, 짧고 단정한 숱 많은 검은 머리(흰 머리 없음), 연한 하늘색 셔츠에 회색 니트 조끼. 같은 학교 동료 교사(존댓말, 해요체). 베트남어 호칭: 서로 tôi / thầy Park(박 선생님) / cô Kang(강 선생님).",
   "topic": {
@@ -80,7 +80,10 @@
     "shotB": "박 선생님 클로즈업. 고민하다가 만족하며 고마워하는 표정",
     "shotC": "강 선생님 클로즈업. 잠깐 생각하다가 자신 있게 제안하는 표정"
   },
-  "uploads": {},
+  "uploads": {
+    "youtube_en": "https://www.youtube.com/watch?v=esCw2p7Z3dM",
+    "youtube_vi": "https://www.youtube.com/watch?v=SwxmKOq1btg"
+  },
   "youtube": {
     "en": {
       "title": "Korean Conversation: Choosing a Field Trip 🏫 #shorts",
