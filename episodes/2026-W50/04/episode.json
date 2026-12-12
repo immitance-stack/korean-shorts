@@ -1,6 +1,6 @@
 {
   "id": "2026-W50-04",
-  "status": "script_approved",
+  "status": "awaiting_approval",
   "style": "photo",
   "cast": "강 선생님: 30대 후반 한국 여성 교사, 어깨선 길이의 매끈한 검은 머리를 낮게 하나로 묶음, 베이지색 블라우스에 연한 회색 재킷. 박 선생님: 30대 후반~40대 초반 한국 남성 교사, 짧고 단정한 숱 많은 검은 머리(흰 머리 없음), 연한 하늘색 셔츠에 회색 니트 조끼. 같은 학교 동료 교사(존댓말, 해요체). 베트남어 호칭: 서로 tôi / thầy Park(박 선생님) / cô Kang(강 선생님).",
   "topic": {
@@ -94,5 +94,6 @@
   "tiktok_vi": {
     "caption": "Tiếng Hàn: Kiểm tra lịch trình chuyến đi 🗓️ Nghe rồi nói theo nhé! #hoctienghan #tienghan #tienghangiaotiep #korean"
   },
-  "publish_date": "2026-12-12"
+  "publish_date": "2026-12-12",
+  "production_note": "감정 음성 사용(3번째 대사는 2번째 시도에서 통과). 받아쓰기 일치, check 오류 0, 길이 60.1초."
 }
