@@ -1,0 +1,97 @@
+{
+  "id": "2026-W51-01",
+  "status": "draft",
+  "style": "photo",
+  "cast": "트레이너: 30대 초반 한국 남성 헬스장 트레이너, 짧고 단정한 검은 머리, 단단한 체격, 검은색 반팔 폴로 운동복 티셔츠. 회원: 30대 중반 한국 여성, 어깨에 닿는 단발 머리(약간 밝은 갈색빛 검은 머리), 연한 분홍색 후드 집업과 베이지색 운동복 바지. 헬스장에서 만난 트레이너와 새 회원(존댓말). 베트남어 호칭: 서로 tôi, 트레이너가 회원에게는 quý khách.",
+  "topic": {
+    "ko": "헬스장 등록하기",
+    "en": "Signing up for the gym",
+    "vi": "Đăng ký phòng gym"
+  },
+  "scene": "헬스장 접수대 (낮)",
+  "characters": [
+    {
+      "id": "member",
+      "name": "회원",
+      "color": "#d64b72",
+      "voice": "Kore"
+    },
+    {
+      "id": "trainer",
+      "name": "트레이너",
+      "color": "#3f6fd1",
+      "voice": "Charon"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "member",
+      "shot": "shotC.png",
+      "emotion": "a little shy but hopeful, visiting for the first time",
+      "emotion_ko": "처음 와서 조금 쑥스럽지만 기대하며",
+      "ko": "안녕하세요. 헬스장에 등록하고 싶어서 왔어요.",
+      "en": "Hello. I'm here because I'd like to sign up for the gym.",
+      "vi": "Xin chào. Tôi đến đây vì muốn đăng ký tập tại phòng gym.",
+      "vi_back_ko": "안녕하세요. 헬스장 회원 가입을 하려고 왔습니다."
+    },
+    {
+      "speaker": "trainer",
+      "shot": "shotB.png",
+      "emotion": "warm and friendly, welcoming a new customer",
+      "emotion_ko": "새 손님을 따뜻하고 친절하게 맞으며",
+      "ko": "어서 오세요. 이용권은 한 달부터 등록하실 수 있습니다.",
+      "en": "Welcome. You can sign up for a membership starting at one month.",
+      "vi": "Chào mừng quý khách. Quý khách có thể đăng ký thẻ tập từ thời hạn một tháng.",
+      "vi_back_ko": "고객님을 환영합니다. 1개월 단위로 회원권을 등록하실 수 있습니다."
+    },
+    {
+      "speaker": "member",
+      "shot": "shotC.png",
+      "emotion": "hesitating then deciding, curious about the price",
+      "emotion_ko": "망설이다 결정하며 가격이 궁금한 듯",
+      "ko": "그럼 우선 한 달만 해 볼게요. 얼마예요?",
+      "en": "Well, I'll give it a try for just one month. How much is it?",
+      "vi": "Vậy thì trước tiên tôi sẽ thử một tháng xem sao. Giá bao nhiêu vậy?",
+      "vi_back_ko": "그럼 우선 한 달 동안 해보고 어떻게 되는지 보겠습니다. 가격은 얼마인가요?"
+    },
+    {
+      "speaker": "trainer",
+      "shot": "shotB.png",
+      "emotion": "friendly and professional, confirming the details",
+      "emotion_ko": "친절하고 프로답게 확인하며",
+      "ko": "한 달에 오만 원입니다. 신분증 가져오셨어요?",
+      "en": "It's 50,000 won a month. Did you bring your ID?",
+      "vi": "Một tháng 50.000 won. Quý khách đã mang theo giấy tờ tùy thân chưa?",
+      "vi_back_ko": "한 달에 50,000원입니다. 신분증은 지참하셨나요?"
+    },
+    {
+      "speaker": "member",
+      "shot": "shotA.png",
+      "emotion": "relieved and casual",
+      "emotion_ko": "안심하며 가볍게",
+      "ko": "네, 여기 있어요.",
+      "en": "Yes, here it is.",
+      "vi": "Vâng, đây ạ.",
+      "vi_back_ko": "네, 여기 있습니다."
+    }
+  ],
+  "shots": {
+    "shotA": "헬스장 접수대 앞에서 등록 서류를 보며 이야기하는 트레이너와 회원 투샷",
+    "shotB": "트레이너 클로즈업. 새 손님을 따뜻하게 맞이하는 표정",
+    "shotC": "회원 클로즈업. 처음 와서 조금 쑥스럽지만 기대하는 표정"
+  },
+  "uploads": {},
+  "youtube": {
+    "en": {
+      "title": "Korean Conversation: Joining a Gym 🏋️ #shorts",
+      "description": "Today's Korean: 헬스장 등록하기 (Signing up for the gym)\n\n회원: 안녕하세요. 헬스장에 등록하고 싶어서 왔어요.\n트레이너: 어서 오세요. 이용권은 한 달부터 등록하실 수 있습니다.\n회원: 그럼 우선 한 달만 해 볼게요. 얼마예요?\n트레이너: 한 달에 오만 원입니다. 신분증 가져오셨어요?\n회원: 네, 여기 있어요.\n\nListen, then repeat slowly! #LearnKorean #KoreanConversation #Korean #shorts\n\nVoices and images were created with AI."
+    },
+    "vi": {
+      "title": "Hội thoại tiếng Hàn: Đăng ký phòng gym 🏋️ #shorts",
+      "description": "Tiếng Hàn hôm nay: 헬스장 등록하기 (Đăng ký phòng gym)\n\n회원: 안녕하세요. 헬스장에 등록하고 싶어서 왔어요.\n트레이너: 어서 오세요. 이용권은 한 달부터 등록하실 수 있습니다.\n회원: 그럼 우선 한 달만 해 볼게요. 얼마예요?\n트레이너: 한 달에 오만 원입니다. 신분증 가져오셨어요?\n회원: 네, 여기 있어요.\n\nNghe rồi nói theo nhé! #HocTiengHan #TiengHan #shorts\n\nGiọng nói và hình ảnh được tạo bằng AI."
+    }
+  },
+  "tiktok_vi": {
+    "caption": "Tiếng Hàn: Đăng ký phòng gym 🏋️ Nghe rồi nói theo nhé! #hoctienghan #tienghan #tienghangiaotiep #korean"
+  }
+}

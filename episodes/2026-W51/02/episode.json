@@ -1,0 +1,87 @@
+{
+  "id": "2026-W51-02",
+  "status": "draft",
+  "style": "photo",
+  "cast": "트레이너: 30대 초반 한국 남성 헬스장 트레이너, 짧고 단정한 검은 머리, 단단한 체격, 검은색 반팔 폴로 운동복 티셔츠. 회원: 30대 중반 한국 여성, 어깨에 닿는 단발 머리(약간 밝은 갈색빛 검은 머리), 연한 분홍색 후드 집업과 베이지색 운동복 바지. 헬스장에서 만난 트레이너와 새 회원(존댓말). 베트남어 호칭: 서로 tôi, 트레이너가 회원에게는 quý khách.",
+  "topic": {
+    "ko": "운동 시작일 정하기",
+    "en": "Choosing a start date",
+    "vi": "Chọn ngày bắt đầu tập"
+  },
+  "scene": "헬스장 접수대 (낮)",
+  "characters": [
+    {
+      "id": "member",
+      "name": "회원",
+      "color": "#d64b72",
+      "voice": "Kore"
+    },
+    {
+      "id": "trainer",
+      "name": "트레이너",
+      "color": "#3f6fd1",
+      "voice": "Charon"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "trainer",
+      "shot": "shotB.png",
+      "emotion": "friendly and efficient, finishing the registration",
+      "emotion_ko": "등록을 마치며 친절하고 시원시원하게",
+      "ko": "등록이 끝났습니다. 운동은 언제부터 시작하시겠어요?",
+      "en": "Your registration is complete. When would you like to start working out?",
+      "vi": "Đã đăng ký xong rồi ạ. Quý khách muốn bắt đầu tập luyện từ khi nào?",
+      "vi_back_ko": "등록이 완료되었습니다. 고객님께서는 언제부터 운동을 시작하시겠습니까?"
+    },
+    {
+      "speaker": "member",
+      "shot": "shotC.png",
+      "emotion": "a little apologetic, busy this week but decided",
+      "emotion_ko": "이번 주는 바빠서 조금 미안해하며 정한 듯",
+      "ko": "이번 주는 바빠서요. 다음 주 월요일부터 할게요.",
+      "en": "I'm busy this week. I'll start next Monday.",
+      "vi": "Tuần này tôi bận. Tôi sẽ bắt đầu từ thứ Hai tuần sau.",
+      "vi_back_ko": "이번 주는 바쁩니다. 다음 주 월요일부터 시작하겠습니다."
+    },
+    {
+      "speaker": "trainer",
+      "shot": "shotB.png",
+      "emotion": "polite and reassuring, confirming the start date",
+      "emotion_ko": "정중하고 믿음직하게 시작일을 확인하며",
+      "ko": "그럼 운동은 다음 주 월요일부터 시작하시는 걸로 알고 있겠습니다. 더 궁금한 건 없으세요?",
+      "en": "So, I understand you'll be starting your workout next Monday. Do you have any other questions?",
+      "vi": "Vậy tôi xin ghi nhận là quý khách sẽ bắt đầu tập luyện từ thứ Hai tuần sau. Quý khách còn thắc mắc gì nữa không ạ?",
+      "vi_back_ko": "그럼 고객님께서 다음 주 월요일부터 운동을 시작하신다는 점을 확인하겠습니다. 다른 궁금한 점은 없으신가요?"
+    },
+    {
+      "speaker": "member",
+      "shot": "shotA.png",
+      "emotion": "cheerful and looking forward to it",
+      "emotion_ko": "밝게 웃으며 기대하는 듯",
+      "ko": "네, 지금은 없는 것 같아요. 월요일에 뵐게요!",
+      "en": "Yeah, I don't think there are any right now. See you on Monday!",
+      "vi": "Vâng, hiện tại thì chắc là không có. Hẹn gặp lại vào thứ Hai nhé!",
+      "vi_back_ko": "네, 현재로서는 아마 없을 것 같아요. 월요일에 뵙겠습니다!"
+    }
+  ],
+  "shots": {
+    "shotA": "접수대에서 등록을 마치고 인사를 나누는 트레이너와 회원 투샷",
+    "shotB": "트레이너 클로즈업. 정중하고 믿음직하게 시작일을 확인하는 표정",
+    "shotC": "회원 클로즈업. 밝게 웃으며 월요일을 기대하는 표정"
+  },
+  "uploads": {},
+  "youtube": {
+    "en": {
+      "title": "Korean Conversation: Starting Next Monday 📅 #shorts",
+      "description": "Today's Korean: 운동 시작일 정하기 (Choosing a start date)\n\n트레이너: 등록이 끝났습니다. 운동은 언제부터 시작하시겠어요?\n회원: 이번 주는 바빠서요. 다음 주 월요일부터 할게요.\n트레이너: 그럼 운동은 다음 주 월요일부터 시작하시는 걸로 알고 있겠습니다. 더 궁금한 건 없으세요?\n회원: 네, 지금은 없는 것 같아요. 월요일에 뵐게요!\n\nListen, then repeat slowly! #LearnKorean #KoreanConversation #Korean #shorts\n\nVoices and images were created with AI."
+    },
+    "vi": {
+      "title": "Hội thoại tiếng Hàn: Bắt đầu từ thứ Hai tuần sau 📅 #shorts",
+      "description": "Tiếng Hàn hôm nay: 운동 시작일 정하기 (Chọn ngày bắt đầu tập)\n\n트레이너: 등록이 끝났습니다. 운동은 언제부터 시작하시겠어요?\n회원: 이번 주는 바빠서요. 다음 주 월요일부터 할게요.\n트레이너: 그럼 운동은 다음 주 월요일부터 시작하시는 걸로 알고 있겠습니다. 더 궁금한 건 없으세요?\n회원: 네, 지금은 없는 것 같아요. 월요일에 뵐게요!\n\nNghe rồi nói theo nhé! #HocTiengHan #TiengHan #shorts\n\nGiọng nói và hình ảnh được tạo bằng AI."
+    }
+  },
+  "tiktok_vi": {
+    "caption": "Tiếng Hàn: Chọn ngày bắt đầu tập 📅 Nghe rồi nói theo nhé! #hoctienghan #tienghan #tienghangiaotiep #korean"
+  }
+}

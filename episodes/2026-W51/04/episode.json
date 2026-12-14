@@ -1,0 +1,97 @@
+{
+  "id": "2026-W51-04",
+  "status": "draft",
+  "style": "photo",
+  "cast": "트레이너: 30대 초반 한국 남성 헬스장 트레이너, 짧고 단정한 검은 머리, 단단한 체격, 검은색 반팔 폴로 운동복 티셔츠. 회원: 30대 중반 한국 여성, 어깨에 닿는 단발 머리(약간 밝은 갈색빛 검은 머리), 연한 분홍색 후드 집업과 베이지색 운동복 바지. 헬스장에서 만난 트레이너와 새 회원(존댓말). 베트남어 호칭: 서로 tôi, 트레이너가 회원에게는 quý khách.",
+  "topic": {
+    "ko": "무리하지 않고 적당히 하기",
+    "en": "Don't overdo it",
+    "vi": "Đừng tập quá sức"
+  },
+  "scene": "헬스장 운동 기구 옆 (낮)",
+  "characters": [
+    {
+      "id": "member",
+      "name": "회원",
+      "color": "#d64b72",
+      "voice": "Kore"
+    },
+    {
+      "id": "trainer",
+      "name": "트레이너",
+      "color": "#3f6fd1",
+      "voice": "Charon"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "member",
+      "shot": "shotC.png",
+      "emotion": "enthusiastic and eager, a bit too ambitious",
+      "emotion_ko": "의욕이 넘쳐 조금 욕심을 내며",
+      "ko": "월요일부터 매일 와서 열심히 하면 더 빨리 좋아지겠죠?",
+      "en": "If I come every day starting Monday and work hard, I'll get better faster, right?",
+      "vi": "Nếu từ thứ Hai tôi đến mỗi ngày và tập luyện chăm chỉ thì sức khỏe sẽ tốt lên nhanh hơn, phải không ạ?",
+      "vi_back_ko": "월요일부터 매일 와서 열심히 운동하면 건강이 더 빨리 좋아지겠죠?"
+    },
+    {
+      "speaker": "trainer",
+      "shot": "shotB.png",
+      "emotion": "calm and gently correcting, concerned about her health",
+      "emotion_ko": "차분하게 바로잡으며 건강을 걱정하는 듯",
+      "ko": "꼭 그렇지는 않아요. 너무 심하게 운동하면 몸이 스트레스를 받아서 건강에 더 안 좋습니다.",
+      "en": "That's not necessarily true. If you exercise too intensely, it puts stress on your body, which is actually worse for your health.",
+      "vi": "Không hẳn vậy đâu. Nếu tập quá sức, cơ thể sẽ bị căng thẳng và điều đó còn không tốt cho sức khỏe hơn.",
+      "vi_back_ko": "꼭 그렇지만은 않습니다. 무리하게 운동하면 몸에 무리가 가며, 오히려 건강에 더 해로울 수 있습니다."
+    },
+    {
+      "speaker": "member",
+      "shot": "shotC.png",
+      "emotion": "surprised then thoughtful, taking it in",
+      "emotion_ko": "놀랐다가 곰곰이 생각하며",
+      "ko": "아, 그래요? 몸이 힘들 땐 쉬어야겠네요.",
+      "en": "Oh, really? I guess I should rest when I'm feeling tired.",
+      "vi": "À, vậy sao? Khi cơ thể mệt thì phải nghỉ ngơi nhỉ.",
+      "vi_back_ko": "아, 그렇구나? 몸이 피곤하면 쉬어야겠지."
+    },
+    {
+      "speaker": "trainer",
+      "shot": "shotB.png",
+      "emotion": "warm and encouraging, giving practical advice",
+      "emotion_ko": "다정하게 격려하며 조언하는 듯",
+      "ko": "네. 무리하지 말고 적당히 하는 게 좋죠.",
+      "en": "Yes. It's best not to overdo it and just take it easy.",
+      "vi": "Vâng. Đừng cố quá, tập vừa phải mới tốt.",
+      "vi_back_ko": "네. 너무 무리하지 마시고, 적당히 하는 게 좋아요."
+    },
+    {
+      "speaker": "member",
+      "shot": "shotA.png",
+      "emotion": "calm and settled, deciding to take it slow",
+      "emotion_ko": "마음을 편히 먹고 천천히 해 보기로 한 듯",
+      "ko": "알겠어요. 제 몸에 맞게 천천히 해 볼게요.",
+      "en": "I understand. I'll take it slow and do what works for me.",
+      "vi": "Tôi hiểu rồi. Tôi sẽ từ từ tập luyện sao cho phù hợp với cơ thể mình.",
+      "vi_back_ko": "알겠습니다. 제 몸에 맞춰 천천히 운동해 보겠습니다."
+    }
+  ],
+  "shots": {
+    "shotA": "헬스장 한쪽에서 편안하게 이야기하는 트레이너와 회원 투샷",
+    "shotB": "트레이너 클로즈업. 건강을 걱정하며 차분히 바로잡아 주는 표정",
+    "shotC": "회원 클로즈업. 놀랐다가 곰곰이 생각하고 마음을 편히 먹는 표정"
+  },
+  "uploads": {},
+  "youtube": {
+    "en": {
+      "title": "Korean Conversation: Don't Overdo It 🧘 #shorts",
+      "description": "Today's Korean: 무리하지 않고 적당히 하기 (Don't overdo it)\n\n회원: 월요일부터 매일 와서 열심히 하면 더 빨리 좋아지겠죠?\n트레이너: 꼭 그렇지는 않아요. 너무 심하게 운동하면 몸이 스트레스를 받아서 건강에 더 안 좋습니다.\n회원: 아, 그래요? 몸이 힘들 땐 쉬어야겠네요.\n트레이너: 네. 무리하지 말고 적당히 하는 게 좋죠.\n회원: 알겠어요. 제 몸에 맞게 천천히 해 볼게요.\n\nListen, then repeat slowly! #LearnKorean #KoreanConversation #Korean #shorts\n\nVoices and images were created with AI."
+    },
+    "vi": {
+      "title": "Hội thoại tiếng Hàn: Đừng tập quá sức 🧘 #shorts",
+      "description": "Tiếng Hàn hôm nay: 무리하지 않고 적당히 하기 (Đừng tập quá sức)\n\n회원: 월요일부터 매일 와서 열심히 하면 더 빨리 좋아지겠죠?\n트레이너: 꼭 그렇지는 않아요. 너무 심하게 운동하면 몸이 스트레스를 받아서 건강에 더 안 좋습니다.\n회원: 아, 그래요? 몸이 힘들 땐 쉬어야겠네요.\n트레이너: 네. 무리하지 말고 적당히 하는 게 좋죠.\n회원: 알겠어요. 제 몸에 맞게 천천히 해 볼게요.\n\nNghe rồi nói theo nhé! #HocTiengHan #TiengHan #shorts\n\nGiọng nói và hình ảnh được tạo bằng AI."
+    }
+  },
+  "tiktok_vi": {
+    "caption": "Tiếng Hàn: Đừng tập quá sức nhé 🧘 Nghe rồi nói theo nhé! #hoctienghan #tienghan #tienghangiaotiep #korean"
+  }
+}
