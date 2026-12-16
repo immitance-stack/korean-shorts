@@ -1,6 +1,6 @@
 {
   "id": "2026-W51-01",
-  "status": "script_approved",
+  "status": "awaiting_approval",
   "style": "photo",
   "cast": "트레이너: 30대 초반 한국 남성 헬스장 트레이너, 짧고 단정한 검은 머리, 단단한 체격, 검은색 반팔 폴로 운동복 티셔츠. 회원: 30대 중반 한국 여성, 어깨에 닿는 단발 머리(약간 밝은 갈색빛 검은 머리), 연한 분홍색 후드 집업과 베이지색 운동복 바지. 헬스장에서 만난 트레이너와 새 회원(존댓말). 베트남어 호칭: 서로 tôi, 트레이너가 회원에게는 quý khách.",
   "topic": {
@@ -94,5 +94,6 @@
   "tiktok_vi": {
     "caption": "Tiếng Hàn: Đăng ký phòng gym 🏋️ Nghe rồi nói theo nhé! #hoctienghan #tienghan #tienghangiaotiep #korean"
   },
-  "publish_date": "2026-12-15"
+  "publish_date": "2026-12-15",
+  "production_note": "12/15 루틴이 사용 한도로 실행되지 않아 12/16에 제작. 감정 음성: 1·2·4번 사용, 3·5번은 기본 음성. 받아쓰기 일치, check 오류 0, 길이 49.3초."
 }
