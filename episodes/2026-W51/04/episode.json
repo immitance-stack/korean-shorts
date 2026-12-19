@@ -1,6 +1,6 @@
 {
   "id": "2026-W51-04",
-  "status": "awaiting_approval",
+  "status": "uploaded",
   "style": "photo",
   "cast": "트레이너: 30대 초반 한국 남성 헬스장 트레이너, 짧고 단정한 검은 머리, 단단한 체격, 검은색 반팔 폴로 운동복 티셔츠. 회원: 30대 중반 한국 여성, 어깨에 닿는 단발 머리(약간 밝은 갈색빛 검은 머리), 연한 분홍색 후드 집업과 베이지색 운동복 바지. 헬스장에서 만난 트레이너와 새 회원(존댓말). 베트남어 호칭: 서로 tôi, 트레이너가 회원에게는 quý khách.",
   "topic": {
@@ -80,7 +80,11 @@
     "shotB": "트레이너 클로즈업. 건강을 걱정하며 차분히 바로잡아 주는 표정",
     "shotC": "회원 클로즈업. 놀랐다가 곰곰이 생각하고 마음을 편히 먹는 표정"
   },
-  "uploads": {},
+  "uploads": {
+    "youtube_en": "https://www.youtube.com/watch?v=vdTG8R3Do5g",
+    "youtube_vi": "https://www.youtube.com/watch?v=0bcW-w5MMDg",
+    "uploaded_at": "2026-12-19T18:34+09:00"
+  },
   "youtube": {
     "en": {
       "title": "Korean Conversation: Don't Overdo It 🧘 #shorts",
