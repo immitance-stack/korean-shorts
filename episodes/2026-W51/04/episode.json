@@ -27,12 +27,12 @@
     {
       "speaker": "member",
       "shot": "shotC.png",
-      "emotion": "enthusiastic and eager, a bit too ambitious",
-      "emotion_ko": "의욕이 넘쳐 조금 욕심을 내며",
-      "ko": "월요일부터 매일 와서 열심히 하면 더 빨리 좋아지겠죠?",
-      "en": "If I come every day starting Monday and work hard, I'll get better faster, right?",
-      "vi": "Nếu từ thứ Hai tôi đến mỗi ngày và tập luyện chăm chỉ thì sức khỏe sẽ tốt lên nhanh hơn, phải không ạ?",
-      "vi_back_ko": "월요일부터 매일 와서 열심히 운동하면 건강이 더 빨리 좋아지겠죠?"
+      "emotion": "enthusiastic and eager, a bit too ambitious about working hard each visit",
+      "emotion_ko": "의욕이 넘쳐 올 때마다 열심히 하겠다며 조금 욕심을 내며",
+      "ko": "월요일부터는 올 때마다 아주 열심히 하면 더 빨리 좋아지겠죠?",
+      "en": "If I work really hard every time I come in starting Monday, I'll get better faster, right?",
+      "vi": "Từ thứ Hai, mỗi lần đến phòng gym, nếu tôi tập luyện thật chăm chỉ thì sức khỏe sẽ tốt lên nhanh hơn, phải không ạ?",
+      "vi_back_ko": "월요일부터 헬스장에 갈 때마다, 제가 정말 열심히 운동하면 건강이 더 빨리 좋아지겠죠?"
     },
     {
       "speaker": "trainer",
@@ -84,16 +84,16 @@
   "youtube": {
     "en": {
       "title": "Korean Conversation: Don't Overdo It 🧘 #shorts",
-      "description": "Today's Korean: 무리하지 않고 적당히 하기 (Don't overdo it)\n\n회원: 월요일부터 매일 와서 열심히 하면 더 빨리 좋아지겠죠?\n트레이너: 꼭 그렇지는 않아요. 너무 심하게 운동하면 몸이 스트레스를 받아서 건강에 더 안 좋습니다.\n회원: 아, 그래요? 몸이 힘들 땐 쉬어야겠네요.\n트레이너: 네. 무리하지 말고 적당히 하는 게 좋죠.\n회원: 알겠어요. 제 몸에 맞게 천천히 해 볼게요.\n\nListen, then repeat slowly! #LearnKorean #KoreanConversation #Korean #shorts\n\nVoices and images were created with AI."
+      "description": "Today's Korean: 무리하지 않고 적당히 하기 (Don't overdo it)\n\n회원: 월요일부터는 올 때마다 아주 열심히 하면 더 빨리 좋아지겠죠?\n트레이너: 꼭 그렇지는 않아요. 너무 심하게 운동하면 몸이 스트레스를 받아서 건강에 더 안 좋습니다.\n회원: 아, 그래요? 몸이 힘들 땐 쉬어야겠네요.\n트레이너: 네. 무리하지 말고 적당히 하는 게 좋죠.\n회원: 알겠어요. 제 몸에 맞게 천천히 해 볼게요.\n\nListen, then repeat slowly! #LearnKorean #KoreanConversation #Korean #shorts\n\nVoices and images were created with AI."
     },
     "vi": {
       "title": "Hội thoại tiếng Hàn: Đừng tập quá sức 🧘 #shorts",
-      "description": "Tiếng Hàn hôm nay: 무리하지 않고 적당히 하기 (Đừng tập quá sức)\n\n회원: 월요일부터 매일 와서 열심히 하면 더 빨리 좋아지겠죠?\n트레이너: 꼭 그렇지는 않아요. 너무 심하게 운동하면 몸이 스트레스를 받아서 건강에 더 안 좋습니다.\n회원: 아, 그래요? 몸이 힘들 땐 쉬어야겠네요.\n트레이너: 네. 무리하지 말고 적당히 하는 게 좋죠.\n회원: 알겠어요. 제 몸에 맞게 천천히 해 볼게요.\n\nNghe rồi nói theo nhé! #HocTiengHan #TiengHan #shorts\n\nGiọng nói và hình ảnh được tạo bằng AI."
+      "description": "Tiếng Hàn hôm nay: 무리하지 않고 적당히 하기 (Đừng tập quá sức)\n\n회원: 월요일부터는 올 때마다 아주 열심히 하면 더 빨리 좋아지겠죠?\n트레이너: 꼭 그렇지는 않아요. 너무 심하게 운동하면 몸이 스트레스를 받아서 건강에 더 안 좋습니다.\n회원: 아, 그래요? 몸이 힘들 땐 쉬어야겠네요.\n트레이너: 네. 무리하지 말고 적당히 하는 게 좋죠.\n회원: 알겠어요. 제 몸에 맞게 천천히 해 볼게요.\n\nNghe rồi nói theo nhé! #HocTiengHan #TiengHan #shorts\n\nGiọng nói và hình ảnh được tạo bằng AI."
     }
   },
   "tiktok_vi": {
     "caption": "Tiếng Hàn: Đừng tập quá sức nhé 🧘 Nghe rồi nói theo nhé! #hoctienghan #tienghan #tienghangiaotiep #korean"
   },
   "publish_date": "2026-12-18",
-  "production_note": "12/19 제작. 감정 음성: 1·2·3·4·5번 모두 사용(2번째 대사는 \"꼭\"이 약하게 들려 다시 생성). 받아쓰기 일치, check 오류 0, 길이 66.2초(60초 넘음)."
+  "production_note": "12/19 제작. 사용자 지적(3편 \"일주일에 세 번\"과 모순)에 따라 1번째 대사를 \"올 때마다\"로 수정하고 음성 다시 생성. 감정 음성 5문장 모두 사용. 받아쓰기 일치, check 오류 0, 길이 67.4초(60초 넘음)."
 }
