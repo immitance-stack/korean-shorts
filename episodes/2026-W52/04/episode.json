@@ -1,0 +1,108 @@
+{
+  "id": "2026-W52-04",
+  "status": "draft",
+  "style": "photo",
+  "cast": "서연: 30대 초반 한국 여성 직장인, 어깨에 닿는 긴 생머리를 낮게 하나로 묶음(검은색), 아이보리색 니트 가디건과 흰 블라우스. 준호: 30대 중반 한국 남성 직장인, 짧고 단정한 검은 머리, 하늘색 셔츠 소매를 걷어 올림. 회사 휴게실에서 이야기하는 직장 동료(존댓말). 베트남어 호칭: 서로 tôi/bạn. 이야기 설정: 서연이 집에서 레몬청(siro chanh)을 만들어 탄산수에 타 마심 — 레몬과 같은 양의 설탕, 하루 숙성, 병 하나에 레몬 두세 개.",
+  "topic": {
+    "ko": "나도 만들어 보고 싶어요",
+    "en": "I want to try making it too",
+    "vi": "Tôi cũng muốn làm thử"
+  },
+  "scene": "회사 휴게실 (퇴근 전)",
+  "characters": [
+    {
+      "id": "seoyeon",
+      "name": "서연",
+      "color": "#d64b72",
+      "voice": "Kore"
+    },
+    {
+      "id": "junho",
+      "name": "준호",
+      "color": "#3f6fd1",
+      "voice": "Charon"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "junho",
+      "shot": "shotB.png",
+      "emotion": "inspired and eager to try it after tasting hers",
+      "emotion_ko": "맛을 보고 나니 해 보고 싶은 마음에 설레며",
+      "ko": "저도 레몬청을 만들어 보고 싶어요.",
+      "en": "I'd like to try making lemon syrup, too.",
+      "vi": "Tôi cũng muốn thử làm siro chanh.",
+      "vi_back_ko": "저도 레몬 시럽을 만들어 보고 싶어요."
+    },
+    {
+      "speaker": "seoyeon",
+      "shot": "shotC.png",
+      "emotion": "encouraging and happy to share her know-how",
+      "emotion_ko": "기뻐하며 아는 걸 알려 주는 듯",
+      "ko": "좋아요! 병 하나에 레몬 두세 개면 돼요.",
+      "en": "Great! Two or three lemons per bottle should be enough.",
+      "vi": "Hay quá! Một chai chỉ cần hai hoặc ba quả chanh là đủ.",
+      "vi_back_ko": "정말 좋네요! 한 병에 레몬 두세 개면 충분하네요."
+    },
+    {
+      "speaker": "junho",
+      "shot": "shotB.png",
+      "emotion": "careful and curious, taking mental notes",
+      "emotion_ko": "꼼꼼하게 메모하듯 물어보며",
+      "ko": "설탕은 얼마나 넣어야 해요?",
+      "en": "How much sugar should I add?",
+      "vi": "Nên cho bao nhiêu đường vậy?",
+      "vi_back_ko": "설탕은 얼마나 넣어야 할까요?"
+    },
+    {
+      "speaker": "seoyeon",
+      "shot": "shotC.png",
+      "emotion": "clear and reassuring, as if it is easy",
+      "emotion_ko": "쉽다는 듯 편하게 알려 주며",
+      "ko": "레몬이랑 같은 양으로 넣으면 돼요.",
+      "en": "Add the same amount as the lemons.",
+      "vi": "Cho lượng đường bằng với lượng chanh là được.",
+      "vi_back_ko": "레몬 양과 같은 양의 설탕을 넣으면 됩니다."
+    },
+    {
+      "speaker": "junho",
+      "shot": "shotB.png",
+      "emotion": "determined and cheerful",
+      "emotion_ko": "의욕적으로 다짐하며",
+      "ko": "알겠어요. 이번 주말에 한번 만들어 볼게요.",
+      "en": "Okay. I'll give it a try this weekend.",
+      "vi": "Tôi hiểu rồi. Cuối tuần này tôi sẽ làm thử.",
+      "vi_back_ko": "알겠습니다. 이번 주말에 한번 해 보겠습니다."
+    },
+    {
+      "speaker": "seoyeon",
+      "shot": "shotC.png",
+      "emotion": "teasing and playful",
+      "emotion_ko": "장난스럽게 한 잔 달라고 하며",
+      "ko": "잘 만들면 저도 한 잔 주세요!",
+      "en": "If you make it well, give me a glass too!",
+      "vi": "Nếu làm ngon thì cho tôi một ly nhé!",
+      "vi_back_ko": "맛있게 만들면 저한테 한 잔 주세요!"
+    }
+  ],
+  "shots": {
+    "shotA": "휴게실 창가에서 밝게 이야기하는 준호와 서연 투샷",
+    "shotB": "준호 클로즈업. 해 보고 싶은 마음에 설레며 꼼꼼히 묻는 표정",
+    "shotC": "서연 클로즈업. 아는 걸 알려 주며 장난스럽게 웃는 표정"
+  },
+  "uploads": {},
+  "youtube": {
+    "en": {
+      "title": "Korean Conversation: I Want to Try Too 🍋 #shorts",
+      "description": "Today's Korean: 나도 만들어 보고 싶어요 (I want to try making it too)\n\n준호: 저도 레몬청을 만들어 보고 싶어요.\n서연: 좋아요! 병 하나에 레몬 두세 개면 돼요.\n준호: 설탕은 얼마나 넣어야 해요?\n서연: 레몬이랑 같은 양으로 넣으면 돼요.\n준호: 알겠어요. 이번 주말에 한번 만들어 볼게요.\n서연: 잘 만들면 저도 한 잔 주세요!\n\nListen, then repeat slowly! #LearnKorean #KoreanConversation #Korean #shorts\n\nVoices and images were created with AI."
+    },
+    "vi": {
+      "title": "Hội thoại tiếng Hàn: Tôi cũng muốn làm thử 🍋 #shorts",
+      "description": "Tiếng Hàn hôm nay: 나도 만들어 보고 싶어요 (Tôi cũng muốn làm thử)\n\n준호: 저도 레몬청을 만들어 보고 싶어요.\n서연: 좋아요! 병 하나에 레몬 두세 개면 돼요.\n준호: 설탕은 얼마나 넣어야 해요?\n서연: 레몬이랑 같은 양으로 넣으면 돼요.\n준호: 알겠어요. 이번 주말에 한번 만들어 볼게요.\n서연: 잘 만들면 저도 한 잔 주세요!\n\nNghe rồi nói theo nhé! #HocTiengHan #TiengHan #shorts\n\nGiọng nói và hình ảnh được tạo bằng AI."
+    }
+  },
+  "tiktok_vi": {
+    "caption": "Tiếng Hàn: Tôi cũng muốn làm thử 🍋 Nghe rồi nói theo nhé! #hoctienghan #tienghan #tienghangiaotiep #korean"
+  },
+  "publish_date": "2026-12-26"
+}

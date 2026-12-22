@@ -1,0 +1,98 @@
+{
+  "id": "2026-W52-01",
+  "status": "draft",
+  "style": "photo",
+  "cast": "서연: 30대 초반 한국 여성 직장인, 어깨에 닿는 긴 생머리를 낮게 하나로 묶음(검은색), 아이보리색 니트 가디건과 흰 블라우스. 준호: 30대 중반 한국 남성 직장인, 짧고 단정한 검은 머리, 하늘색 셔츠 소매를 걷어 올림. 회사 휴게실에서 이야기하는 직장 동료(존댓말). 베트남어 호칭: 서로 tôi/bạn. 이야기 설정: 서연이 집에서 레몬청(siro chanh)을 만들어 탄산수에 타 마심 — 레몬과 같은 양의 설탕, 하루 숙성, 병 하나에 레몬 두세 개.",
+  "topic": {
+    "ko": "집에서 만든 음료수",
+    "en": "Homemade drinks",
+    "vi": "Đồ uống tự làm tại nhà"
+  },
+  "scene": "회사 휴게실 (점심시간 후)",
+  "characters": [
+    {
+      "id": "seoyeon",
+      "name": "서연",
+      "color": "#d64b72",
+      "voice": "Kore"
+    },
+    {
+      "id": "junho",
+      "name": "준호",
+      "color": "#3f6fd1",
+      "voice": "Charon"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "junho",
+      "shot": "shotB.png",
+      "emotion": "curious and casual, noticing a colleague absorbed in her phone during the break",
+      "emotion_ko": "휴식 시간에 편하게, 폰을 열심히 보는 동료가 궁금한 듯",
+      "ko": "뭘 그렇게 열심히 보고 있어요?",
+      "en": "What are you looking at so intently?",
+      "vi": "Bạn đang xem gì mà chăm chú thế?",
+      "vi_back_ko": "무엇을 그렇게 열심히 보고 계신가요?"
+    },
+    {
+      "speaker": "seoyeon",
+      "shot": "shotC.png",
+      "emotion": "excited and chatty, sharing something she just read",
+      "emotion_ko": "방금 본 소식을 신나게 들려주며",
+      "ko": "요즘 집에서 만들어 먹는 음료수가 인기래요. 만드는 법도 간단하고 쉬워서 많이 만든대요.",
+      "en": "Homemade drinks are really popular these days. People say they make them a lot because they're simple and easy to make.",
+      "vi": "Nghe nói dạo này đồ uống tự làm tại nhà đang rất được ưa chuộng. Cách làm cũng đơn giản và dễ nên nhiều người làm lắm.",
+      "vi_back_ko": "요즘 집에서 직접 만드는 음료가 큰 인기를 끌고 있다고 하네요. 만드는 법도 간단하고 쉬워서 많은 사람들이 직접 만들고 있답니다."
+    },
+    {
+      "speaker": "junho",
+      "shot": "shotB.png",
+      "emotion": "impressed and thoughtful, nodding along",
+      "emotion_ko": "감탄하며 고개를 끄덕이는 듯",
+      "ko": "직접 만드니까 파는 것보다 건강에 좋겠네요.",
+      "en": "Since you make it yourself, it must be healthier than store-bought.",
+      "vi": "Vì tự làm nên chắc chắn sẽ tốt cho sức khỏe hơn đồ mua sẵn.",
+      "vi_back_ko": "직접 만든 것이니, 시중에서 파는 제품보다 분명 건강에 더 좋을 것입니다."
+    },
+    {
+      "speaker": "seoyeon",
+      "shot": "shotC.png",
+      "emotion": "cheerful and a little eager to try it herself",
+      "emotion_ko": "밝고 직접 해 보고 싶은 마음에 들떠서",
+      "ko": "맞아요. 저도 한번 만들어 보려고요.",
+      "en": "That's right. I'm going to try making one too.",
+      "vi": "Đúng vậy. Tôi cũng định thử làm một lần xem sao.",
+      "vi_back_ko": "맞아요. 저도 한 번 해볼까 생각 중이에요."
+    },
+    {
+      "speaker": "junho",
+      "shot": "shotB.png",
+      "emotion": "interested and encouraging",
+      "emotion_ko": "흥미롭다는 듯 응원하며",
+      "ko": "오, 그래요? 어떤 음료수를 만들지 궁금하네요.",
+      "en": "Oh, really? I'm curious to see what kind of drink you'll make.",
+      "vi": "Ồ, vậy sao? Tôi tò mò không biết bạn sẽ làm đồ uống gì.",
+      "vi_back_ko": "오, 그래요? 어떤 음료를 만들지 궁금하네요."
+    }
+  ],
+  "shots": {
+    "shotA": "회사 휴게실 테이블에 앉아 이야기하는 준호와 서연 투샷",
+    "shotB": "준호 클로즈업. 휴대폰을 보는 동료가 궁금하고 흥미로운 표정",
+    "shotC": "서연 클로즈업. 방금 본 소식을 신나게 들려주는 표정"
+  },
+  "uploads": {},
+  "youtube": {
+    "en": {
+      "title": "Korean Conversation: Homemade Drinks 🍋 #shorts",
+      "description": "Today's Korean: 집에서 만든 음료수 (Homemade drinks)\n\n준호: 뭘 그렇게 열심히 보고 있어요?\n서연: 요즘 집에서 만들어 먹는 음료수가 인기래요. 만드는 법도 간단하고 쉬워서 많이 만든대요.\n준호: 직접 만드니까 파는 것보다 건강에 좋겠네요.\n서연: 맞아요. 저도 한번 만들어 보려고요.\n준호: 오, 그래요? 어떤 음료수를 만들지 궁금하네요.\n\nListen, then repeat slowly! #LearnKorean #KoreanConversation #Korean #shorts\n\nVoices and images were created with AI."
+    },
+    "vi": {
+      "title": "Hội thoại tiếng Hàn: Đồ uống tự làm tại nhà 🍋 #shorts",
+      "description": "Tiếng Hàn hôm nay: 집에서 만든 음료수 (Đồ uống tự làm tại nhà)\n\n준호: 뭘 그렇게 열심히 보고 있어요?\n서연: 요즘 집에서 만들어 먹는 음료수가 인기래요. 만드는 법도 간단하고 쉬워서 많이 만든대요.\n준호: 직접 만드니까 파는 것보다 건강에 좋겠네요.\n서연: 맞아요. 저도 한번 만들어 보려고요.\n준호: 오, 그래요? 어떤 음료수를 만들지 궁금하네요.\n\nNghe rồi nói theo nhé! #HocTiengHan #TiengHan #shorts\n\nGiọng nói và hình ảnh được tạo bằng AI."
+    }
+  },
+  "tiktok_vi": {
+    "caption": "Tiếng Hàn: Đồ uống tự làm tại nhà 🍋 Nghe rồi nói theo nhé! #hoctienghan #tienghan #tienghangiaotiep #korean"
+  },
+  "publish_date": "2026-12-23"
+}

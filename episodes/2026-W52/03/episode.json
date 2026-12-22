@@ -1,0 +1,108 @@
+{
+  "id": "2026-W52-03",
+  "status": "draft",
+  "style": "photo",
+  "cast": "서연: 30대 초반 한국 여성 직장인, 어깨에 닿는 긴 생머리를 낮게 하나로 묶음(검은색), 아이보리색 니트 가디건과 흰 블라우스. 준호: 30대 중반 한국 남성 직장인, 짧고 단정한 검은 머리, 하늘색 셔츠 소매를 걷어 올림. 회사 휴게실에서 이야기하는 직장 동료(존댓말). 베트남어 호칭: 서로 tôi/bạn. 이야기 설정: 서연이 집에서 레몬청(siro chanh)을 만들어 탄산수에 타 마심 — 레몬과 같은 양의 설탕, 하루 숙성, 병 하나에 레몬 두세 개.",
+  "topic": {
+    "ko": "맛 표현하기",
+    "en": "Talking about taste",
+    "vi": "Nhận xét hương vị"
+  },
+  "scene": "회사 휴게실 (점심시간)",
+  "characters": [
+    {
+      "id": "seoyeon",
+      "name": "서연",
+      "color": "#d64b72",
+      "voice": "Kore"
+    },
+    {
+      "id": "junho",
+      "name": "준호",
+      "color": "#3f6fd1",
+      "voice": "Charon"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "seoyeon",
+      "shot": "shotC.png",
+      "emotion": "proud and excited, presenting what she made",
+      "emotion_ko": "뿌듯하고 들떠서 직접 만든 걸 내밀며",
+      "ko": "어제 만든 레몬청이에요. 하루 지났으니까 이제 먹을 수 있어요.",
+      "en": "This is the lemon syrup I made yesterday. It's been a day, so it's ready now.",
+      "vi": "Đây là siro chanh tôi làm hôm qua. Đã qua một ngày rồi nên bây giờ dùng được rồi.",
+      "vi_back_ko": "이건 어제 제가 만든 레몬 시럽이에요. 하루가 지났으니 이제 마셔도 돼요."
+    },
+    {
+      "speaker": "junho",
+      "shot": "shotB.png",
+      "emotion": "pleasantly impressed and curious",
+      "emotion_ko": "예쁜 병에 감탄하며 궁금해하는 듯",
+      "ko": "우와, 병이 정말 예쁘네요. 어떻게 마시면 돼요?",
+      "en": "Wow, that bottle is really pretty. How do I drink it?",
+      "vi": "Ôi, chai này đẹp quá. Uống như thế nào vậy?",
+      "vi_back_ko": "와, 이 병 정말 예쁘네요. 어떻게 마시는 건가요?"
+    },
+    {
+      "speaker": "seoyeon",
+      "shot": "shotC.png",
+      "emotion": "friendly and helpful, explaining step by step",
+      "emotion_ko": "친절하게 차근차근 알려 주며",
+      "ko": "컵에 레몬청을 조금 넣고 시원한 탄산수를 부으면 레몬에이드가 돼요.",
+      "en": "Pour a little lemon syrup into a glass and add some chilled sparkling water to make lemonade.",
+      "vi": "Chỉ cần cho một ít siro chanh vào cốc, rót thêm nước có ga mát lạnh vào là thành nước chanh.",
+      "vi_back_ko": "컵에 레몬 시럽을 조금 넣고, 시원한 탄산수를 부어주면 레몬 음료가 완성됩니다."
+    },
+    {
+      "speaker": "junho",
+      "shot": "shotB.png",
+      "emotion": "delighted, savoring the first sip",
+      "emotion_ko": "한 모금 마시고 맛에 감탄하며",
+      "ko": "음, 정말 맛있네요! 달콤하고 상큼해요.",
+      "en": "Hmm, this is really delicious! It's sweet and refreshing.",
+      "vi": "Ừm, ngon thật đấy! Vừa ngọt vừa tươi mát.",
+      "vi_back_ko": "음, 정말 맛있네요! 달콤하면서도 상큼해요."
+    },
+    {
+      "speaker": "seoyeon",
+      "shot": "shotC.png",
+      "emotion": "relieved and happy that he likes it",
+      "emotion_ko": "마음에 들어 해서 안도하고 기뻐하며",
+      "ko": "입에 맞는다니 다행이에요.",
+      "en": "I'm glad you like it.",
+      "vi": "May quá, bạn thấy hợp khẩu vị.",
+      "vi_back_ko": "다행이네요, 입맛에 맞으셨군요."
+    },
+    {
+      "speaker": "junho",
+      "shot": "shotB.png",
+      "emotion": "sincere and enthusiastic",
+      "emotion_ko": "진심으로 감탄하며",
+      "ko": "파는 것보다 훨씬 맛있어요.",
+      "en": "It tastes much better than the store-bought kind.",
+      "vi": "Ngon hơn nhiều so với đồ mua sẵn.",
+      "vi_back_ko": "시중에서 파는 것보다 훨씬 더 맛있다."
+    }
+  ],
+  "shots": {
+    "shotA": "휴게실 테이블 위의 레몬청 병과 컵을 앞에 두고 이야기하는 준호와 서연 투샷",
+    "shotB": "준호 클로즈업. 한 모금 마시고 맛에 감탄하는 표정",
+    "shotC": "서연 클로즈업. 직접 만든 걸 내밀며 뿌듯해하는 표정"
+  },
+  "uploads": {},
+  "youtube": {
+    "en": {
+      "title": "Korean Conversation: Describing Taste 😋 #shorts",
+      "description": "Today's Korean: 맛 표현하기 (Talking about taste)\n\n서연: 어제 만든 레몬청이에요. 하루 지났으니까 이제 먹을 수 있어요.\n준호: 우와, 병이 정말 예쁘네요. 어떻게 마시면 돼요?\n서연: 컵에 레몬청을 조금 넣고 시원한 탄산수를 부으면 레몬에이드가 돼요.\n준호: 음, 정말 맛있네요! 달콤하고 상큼해요.\n서연: 입에 맞는다니 다행이에요.\n준호: 파는 것보다 훨씬 맛있어요.\n\nListen, then repeat slowly! #LearnKorean #KoreanConversation #Korean #shorts\n\nVoices and images were created with AI."
+    },
+    "vi": {
+      "title": "Hội thoại tiếng Hàn: Nhận xét hương vị 😋 #shorts",
+      "description": "Tiếng Hàn hôm nay: 맛 표현하기 (Nhận xét hương vị)\n\n서연: 어제 만든 레몬청이에요. 하루 지났으니까 이제 먹을 수 있어요.\n준호: 우와, 병이 정말 예쁘네요. 어떻게 마시면 돼요?\n서연: 컵에 레몬청을 조금 넣고 시원한 탄산수를 부으면 레몬에이드가 돼요.\n준호: 음, 정말 맛있네요! 달콤하고 상큼해요.\n서연: 입에 맞는다니 다행이에요.\n준호: 파는 것보다 훨씬 맛있어요.\n\nNghe rồi nói theo nhé! #HocTiengHan #TiengHan #shorts\n\nGiọng nói và hình ảnh được tạo bằng AI."
+    }
+  },
+  "tiktok_vi": {
+    "caption": "Tiếng Hàn: Nhận xét hương vị 😋 Nghe rồi nói theo nhé! #hoctienghan #tienghan #tienghangiaotiep #korean"
+  },
+  "publish_date": "2026-12-25"
+}

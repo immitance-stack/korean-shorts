@@ -1,0 +1,108 @@
+{
+  "id": "2026-W52-02",
+  "status": "draft",
+  "style": "photo",
+  "cast": "서연: 30대 초반 한국 여성 직장인, 어깨에 닿는 긴 생머리를 낮게 하나로 묶음(검은색), 아이보리색 니트 가디건과 흰 블라우스. 준호: 30대 중반 한국 남성 직장인, 짧고 단정한 검은 머리, 하늘색 셔츠 소매를 걷어 올림. 회사 휴게실에서 이야기하는 직장 동료(존댓말). 베트남어 호칭: 서로 tôi/bạn. 이야기 설정: 서연이 집에서 레몬청(siro chanh)을 만들어 탄산수에 타 마심 — 레몬과 같은 양의 설탕, 하루 숙성, 병 하나에 레몬 두세 개.",
+  "topic": {
+    "ko": "만드는 방법 물어보기",
+    "en": "Asking how to make it",
+    "vi": "Hỏi cách làm"
+  },
+  "scene": "회사 휴게실 (다음 날 오전)",
+  "characters": [
+    {
+      "id": "seoyeon",
+      "name": "서연",
+      "color": "#d64b72",
+      "voice": "Kore"
+    },
+    {
+      "id": "junho",
+      "name": "준호",
+      "color": "#3f6fd1",
+      "voice": "Charon"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "junho",
+      "shot": "shotB.png",
+      "emotion": "curious and friendly, chatting in the pantry the next morning",
+      "emotion_ko": "다음 날 아침 휴게실에서 편하게 궁금해하며",
+      "ko": "어제 말한 음료수는 어떻게 만들어요?",
+      "en": "How do you make the drink you mentioned yesterday?",
+      "vi": "Đồ uống bạn nói hôm qua, làm như thế nào vậy?",
+      "vi_back_ko": "어제 말씀하신 음료, 어떻게 만드는 건가요?"
+    },
+    {
+      "speaker": "seoyeon",
+      "shot": "shotC.png",
+      "emotion": "happy to explain, clear and matter-of-fact",
+      "emotion_ko": "신나서 차근차근 설명하며",
+      "ko": "레몬청이에요. 레몬을 얇게 썰어서 같은 양의 설탕에 재워 두면 돼요.",
+      "en": "It's lemon syrup. Just slice the lemons thinly and let them soak in an equal amount of sugar.",
+      "vi": "Là siro chanh. Chỉ cần thái chanh thành lát mỏng rồi ngâm với lượng đường bằng nhau là được.",
+      "vi_back_ko": "레몬 시럽입니다. 레몬을 얇게 썰어서 같은 양의 설탕에 담가두기만 하면 됩니다."
+    },
+    {
+      "speaker": "junho",
+      "shot": "shotB.png",
+      "emotion": "pleasantly surprised that it is so easy",
+      "emotion_ko": "의외로 간단해서 놀라며",
+      "ko": "그게 다예요? 정말 간단하네요.",
+      "en": "Is that all? That's really simple.",
+      "vi": "Chỉ có vậy thôi sao? Đơn giản thật đấy.",
+      "vi_back_ko": "그게 다야? 정말 간단하네."
+    },
+    {
+      "speaker": "seoyeon",
+      "shot": "shotC.png",
+      "emotion": "cheerful and confident about her plan for tonight",
+      "emotion_ko": "오늘 저녁 계획에 들떠서 자신 있게",
+      "ko": "네. 하루 정도 두면 레몬청이 완성돼요. 오늘 퇴근하고 만들어 보려고요.",
+      "en": "Yes. If you let it sit for about a day, the lemon syrup will be ready. I'm going to try making some after work today.",
+      "vi": "Vâng. Để khoảng một ngày là siro chanh sẽ xong. Hôm nay tan làm tôi định làm thử.",
+      "vi_back_ko": "네. 하루 정도 두면 레몬 시럽이 완성될 거예요. 오늘 퇴근하고 한번 만들어 볼 생각이에요."
+    },
+    {
+      "speaker": "junho",
+      "shot": "shotB.png",
+      "emotion": "friendly and playful, hoping for a taste",
+      "emotion_ko": "장난스럽게 맛보고 싶어 하며",
+      "ko": "완성되면 저도 맛 좀 보여 주세요.",
+      "en": "When it's done, please let me try some.",
+      "vi": "Khi làm xong, cho tôi nếm thử một chút nhé.",
+      "vi_back_ko": "다 만들면, 저한테 조금 맛보게 해 주세요."
+    },
+    {
+      "speaker": "seoyeon",
+      "shot": "shotC.png",
+      "emotion": "warm and generous, happy to share",
+      "emotion_ko": "기분 좋게 흔쾌히",
+      "ko": "그럼요. 완성되면 내일 가져올게요.",
+      "en": "Sure. I'll bring it tomorrow once it's done.",
+      "vi": "Được chứ. Khi nào xong, ngày mai tôi sẽ mang đến.",
+      "vi_back_ko": "다 끝나면 내일 가져다 드리겠습니다."
+    }
+  ],
+  "shots": {
+    "shotA": "휴게실 커피 머신 옆에서 이야기하는 준호와 서연 투샷",
+    "shotB": "준호 클로즈업. 의외로 간단해서 놀라며 맛이 궁금한 표정",
+    "shotC": "서연 클로즈업. 신나서 만드는 방법을 설명하는 표정"
+  },
+  "uploads": {},
+  "youtube": {
+    "en": {
+      "title": "Korean Conversation: How to Make It 🍋 #shorts",
+      "description": "Today's Korean: 만드는 방법 물어보기 (Asking how to make it)\n\n준호: 어제 말한 음료수는 어떻게 만들어요?\n서연: 레몬청이에요. 레몬을 얇게 썰어서 같은 양의 설탕에 재워 두면 돼요.\n준호: 그게 다예요? 정말 간단하네요.\n서연: 네. 하루 정도 두면 레몬청이 완성돼요. 오늘 퇴근하고 만들어 보려고요.\n준호: 완성되면 저도 맛 좀 보여 주세요.\n서연: 그럼요. 완성되면 내일 가져올게요.\n\nListen, then repeat slowly! #LearnKorean #KoreanConversation #Korean #shorts\n\nVoices and images were created with AI."
+    },
+    "vi": {
+      "title": "Hội thoại tiếng Hàn: Hỏi cách làm 🍋 #shorts",
+      "description": "Tiếng Hàn hôm nay: 만드는 방법 물어보기 (Hỏi cách làm)\n\n준호: 어제 말한 음료수는 어떻게 만들어요?\n서연: 레몬청이에요. 레몬을 얇게 썰어서 같은 양의 설탕에 재워 두면 돼요.\n준호: 그게 다예요? 정말 간단하네요.\n서연: 네. 하루 정도 두면 레몬청이 완성돼요. 오늘 퇴근하고 만들어 보려고요.\n준호: 완성되면 저도 맛 좀 보여 주세요.\n서연: 그럼요. 완성되면 내일 가져올게요.\n\nNghe rồi nói theo nhé! #HocTiengHan #TiengHan #shorts\n\nGiọng nói và hình ảnh được tạo bằng AI."
+    }
+  },
+  "tiktok_vi": {
+    "caption": "Tiếng Hàn: Hỏi cách làm siro chanh 🍋 Nghe rồi nói theo nhé! #hoctienghan #tienghan #tienghangiaotiep #korean"
+  },
+  "publish_date": "2026-12-24"
+}
