@@ -80,7 +80,10 @@
     "shotB": "준호 클로즈업. 휴대폰을 보는 동료가 궁금하고 흥미로운 표정",
     "shotC": "서연 클로즈업. 방금 본 소식을 신나게 들려주는 표정"
   },
-  "uploads": {},
+  "uploads": {
+    "youtube_en": "https://www.youtube.com/watch?v=eGhGP2rTUj0",
+    "uploaded_at_en": "2026-12-24T17:10+09:00"
+  },
   "youtube": {
     "en": {
       "title": "Korean Conversation: Homemade Drinks 🍋 #shorts",
@@ -95,5 +98,5 @@
     "caption": "Tiếng Hàn: Đồ uống tự làm tại nhà 🍋 Nghe rồi nói theo nhé! #hoctienghan #tienghan #tienghangiaotiep #korean"
   },
   "publish_date": "2026-12-23",
-  "production_note": "12/23 제작. 감정 음성: 1·2·5번 사용, 3·4번은 기본 음성(Gemini 한도로 받아쓰기 검사를 못 해 기본보다 10%+ 긴 감정 음성을 기본으로 교체). 5번은 3번째 시도에서 통과. check 오류 0, 길이 57.9초."
+  "production_note": "12/23 제작. 감정 음성: 1·2·5번 사용, 3·4번은 기본 음성(Gemini 한도로 받아쓰기 검사를 못 해 기본보다 10%+ 긴 감정 음성을 기본으로 교체). 5번은 3번째 시도에서 통과. check 오류 0, 길이 57.9초. 12/24 영어판만 YouTube 업로드 성공, 베트남어판은 Zapier 제한(throttled)으로 대기 중."
 }
