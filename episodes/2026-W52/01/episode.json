@@ -98,5 +98,5 @@
     "caption": "Tiếng Hàn: Đồ uống tự làm tại nhà 🍋 Nghe rồi nói theo nhé! #hoctienghan #tienghan #tienghangiaotiep #korean"
   },
   "publish_date": "2026-12-23",
-  "production_note": "12/23 제작. 감정 음성: 1·2·5번 사용, 3·4번은 기본 음성(Gemini 한도로 받아쓰기 검사를 못 해 기본보다 10%+ 긴 감정 음성을 기본으로 교체). 5번은 3번째 시도에서 통과. check 오류 0, 길이 57.9초. 12/24 영어판만 YouTube 업로드 성공, 베트남어판은 Zapier 제한(throttled)으로 대기 중."
+  "production_note": "12/25 수정본. 감정 음성: 1·5번 사용, 2·3·4번은 기본 음성. 서연 첫 대사(2번)의 감정 음성에 대본에 없는 \"우와, 이 사진 봐요.\"가 들어가 있어(12/23 업로드본 영어판) 기본 음성으로 교체. 받아쓰기(voice/slow 포함) 대본과 일치, check 오류 0, 길이 59.1초. 12/23 업로드한 영어판(eGhGP2rTUj0)은 수정본으로 교체 필요."
 }
