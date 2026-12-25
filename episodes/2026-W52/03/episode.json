@@ -105,5 +105,5 @@
     "caption": "Tiếng Hàn: Nhận xét hương vị 😋 Nghe rồi nói theo nhé! #hoctienghan #tienghan #tienghangiaotiep #korean"
   },
   "publish_date": "2026-12-25",
-  "production_note": "12/25 제작. 감정 음성: 1·2·3·4·6번 사용, 5번은 기본 음성(감정 음성이 기준보다 길어 3번 탈락). 받아쓰기 일치, check 오류 0, 길이 63.2초. 12/25 서연 클로즈업(shotC)이 1편과 다른 사람처럼 보인다는 의견으로 1편 shotC를 기준으로 다시 생성해 교체(음성은 그대로)."
+  "production_note": "12/25 제작. 감정 음성: 1·2·3·4·6번 사용, 5번은 기본 음성(감정 음성이 기준보다 길어 3번 탈락). 받아쓰기 일치, check 오류 0, 길이 63.2초. 12/25 서연 클로즈업(shotC)이 1편과 다른 사람처럼 보인다는 의견으로 1편 shotC를 기준으로 다시 생성해 교체(음성은 그대로). 12/25 승인 후 YouTube 업로드는 Zapier 제한(throttled)으로 대기 중."
 }
