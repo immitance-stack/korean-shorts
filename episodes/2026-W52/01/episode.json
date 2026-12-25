@@ -1,6 +1,6 @@
 {
   "id": "2026-W52-01",
-  "status": "awaiting_approval",
+  "status": "uploaded",
   "style": "photo",
   "cast": "서연: 30대 초반 한국 여성 직장인, 어깨에 닿는 긴 생머리를 낮게 하나로 묶음(검은색), 아이보리색 니트 가디건과 흰 블라우스. 준호: 30대 중반 한국 남성 직장인, 짧고 단정한 검은 머리, 하늘색 셔츠 소매를 걷어 올림. 회사 휴게실에서 이야기하는 직장 동료(존댓말). 베트남어 호칭: 서로 tôi/bạn. 이야기 설정: 서연이 집에서 레몬청(siro chanh)을 만들어 탄산수에 타 마심 — 레몬과 같은 양의 설탕, 하루 숙성, 병 하나에 레몬 두세 개.",
   "topic": {
@@ -81,8 +81,10 @@
     "shotC": "서연 클로즈업. 방금 본 소식을 신나게 들려주는 표정"
   },
   "uploads": {
-    "youtube_en": "https://www.youtube.com/watch?v=eGhGP2rTUj0",
-    "uploaded_at_en": "2026-12-24T17:10+09:00"
+    "youtube_en": "https://www.youtube.com/watch?v=LY3ByZV-siQ",
+    "youtube_vi": "https://www.youtube.com/watch?v=EZEystI19Pg",
+    "uploaded_at": "2026-12-25T20:31+09:00",
+    "replaced_en_old": "https://www.youtube.com/watch?v=eGhGP2rTUj0 (대본에 없는 말이 들어가 사용자가 비공개 처리)"
   },
   "youtube": {
     "en": {
@@ -98,5 +100,5 @@
     "caption": "Tiếng Hàn: Đồ uống tự làm tại nhà 🍋 Nghe rồi nói theo nhé! #hoctienghan #tienghan #tienghangiaotiep #korean"
   },
   "publish_date": "2026-12-23",
-  "production_note": "12/25 수정본. 감정 음성: 1·5번 사용, 2·3·4번은 기본 음성. 서연 첫 대사(2번)의 감정 음성에 대본에 없는 \"우와, 이 사진 봐요.\"가 들어가 있어(12/23 업로드본 영어판) 기본 음성으로 교체. 받아쓰기(voice/slow 포함) 대본과 일치, check 오류 0, 길이 59.1초. 12/23 업로드한 영어판(eGhGP2rTUj0)은 수정본으로 교체 필요."
+  "production_note": "12/25 수정본. 감정 음성: 1·5번 사용, 2·3·4번은 기본 음성. 서연 첫 대사(2번)의 감정 음성에 대본에 없는 \"우와, 이 사진 봐요.\"가 들어가 있어(12/23 업로드본 영어판) 기본 음성으로 교체. 받아쓰기(voice/slow 포함) 대본과 일치, check 오류 0, 길이 59.1초. 12/23 업로드한 영어판(eGhGP2rTUj0)은 수정본으로 교체 필요. 12/25 수정본 en·vi 업로드 완료."
 }
