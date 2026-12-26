@@ -1,6 +1,6 @@
 {
   "id": "2026-W52-03",
-  "status": "awaiting_approval",
+  "status": "uploaded",
   "style": "photo",
   "cast": "서연: 30대 초반 한국 여성 직장인, 어깨에 닿는 긴 생머리를 낮게 하나로 묶음(검은색), 아이보리색 니트 가디건과 흰 블라우스. 준호: 30대 중반 한국 남성 직장인, 짧고 단정한 검은 머리, 하늘색 셔츠 소매를 걷어 올림. 회사 휴게실에서 이야기하는 직장 동료(존댓말). 베트남어 호칭: 서로 tôi/bạn. 이야기 설정: 서연이 집에서 레몬청(siro chanh)을 만들어 탄산수에 타 마심 — 레몬과 같은 양의 설탕, 하루 숙성, 병 하나에 레몬 두세 개.",
   "topic": {
@@ -90,7 +90,11 @@
     "shotB": "준호 클로즈업. 한 모금 마시고 맛에 감탄하는 표정",
     "shotC": "서연 클로즈업. 직접 만든 걸 내밀며 뿌듯해하는 표정"
   },
-  "uploads": {},
+  "uploads": {
+    "youtube_en": "https://www.youtube.com/watch?v=XG7YKgY2QPA",
+    "youtube_vi": "https://www.youtube.com/watch?v=NK-vOsVqrpk",
+    "uploaded_at": "2026-12-26T17:11+09:00"
+  },
   "youtube": {
     "en": {
       "title": "Korean Conversation: Describing Taste 😋 #shorts",
@@ -105,5 +109,5 @@
     "caption": "Tiếng Hàn: Nhận xét hương vị 😋 Nghe rồi nói theo nhé! #hoctienghan #tienghan #tienghangiaotiep #korean"
   },
   "publish_date": "2026-12-25",
-  "production_note": "12/25 제작. 감정 음성: 1·2·3·4·6번 사용, 5번은 기본 음성(감정 음성이 기준보다 길어 3번 탈락). 받아쓰기 일치, check 오류 0, 길이 63.2초. 12/25 서연 클로즈업(shotC)이 1편과 다른 사람처럼 보인다는 의견으로 1편 shotC를 기준으로 다시 생성해 교체(음성은 그대로). 12/25 승인 후 YouTube 업로드는 Zapier 제한(throttled)으로 대기 중."
+  "production_note": "12/25 제작. 감정 음성: 1·2·3·4·6번 사용, 5번은 기본 음성(감정 음성이 기준보다 길어 3번 탈락). 받아쓰기 일치, check 오류 0, 길이 63.2초. 12/25 서연 클로즈업(shotC)이 1편과 다른 사람처럼 보인다는 의견으로 1편 shotC를 기준으로 다시 생성해 교체(음성은 그대로). 12/26 업로드 완료."
 }
