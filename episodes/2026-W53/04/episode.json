@@ -1,0 +1,98 @@
+{
+  "id": "2026-W53-04",
+  "status": "draft",
+  "style": "photo",
+  "cast": "유진: 30대 초반 한국 여성 직장인, 턱선 길이의 단정한 검은 단발머리(보브), 연한 회색 재킷에 흰 티셔츠. 지훈: 30대 중반 한국 남성 직장인, 짧고 단정한 검은 머리에 얇은 은테 안경, 남색 니트 아래 흰 셔츠 깃. 회사 근처 카페에서 점심 후 이야기하는 직장 동료(존댓말). 베트남어 호칭: 서로 tôi/bạn. 이야기 설정: 동료 현아 씨가 회사를 그만두고 1년 계획으로 세계여행을 떠남(Hyun-ah).",
+  "topic": {
+    "ko": "응원하기",
+    "en": "Cheering someone on",
+    "vi": "Cổ vũ, động viên"
+  },
+  "scene": "회사 근처 카페 (점심 후)",
+  "characters": [
+    {
+      "id": "jihun",
+      "name": "지훈",
+      "color": "#3f6fd1",
+      "voice": "Charon"
+    },
+    {
+      "id": "yujin",
+      "name": "유진",
+      "color": "#d64b72",
+      "voice": "Kore"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "jihun",
+      "shot": "shotB.png",
+      "emotion": "friendly and thoughtful, suggesting an idea",
+      "emotion_ko": "다정하게 생각을 꺼내며 제안하듯",
+      "ko": "현아 씨 마지막 출근일에 작은 선물을 주면 어떨까요?",
+      "en": "How about giving Hyun-ah a small gift on her last day at work?",
+      "vi": "Tặng Hyun-ah một món quà nhỏ vào ngày đi làm cuối cùng thì sao nhỉ?",
+      "vi_back_ko": "현아에게 마지막 출근 날에 작은 선물을 하나 주는 건 어떨까?"
+    },
+    {
+      "speaker": "yujin",
+      "shot": "shotC.png",
+      "emotion": "cheerful and pleased, offering an idea",
+      "emotion_ko": "기분 좋게 아이디어를 내며",
+      "ko": "좋아요. 여행을 가니까 여행 노트가 어때요?",
+      "en": "Sure. Since she's going traveling, how about a travel journal?",
+      "vi": "Hay đấy. Bạn ấy đi du lịch mà, tặng một cuốn sổ du lịch thì sao?",
+      "vi_back_ko": "그거 좋네요. 그 친구 여행 가는데, 여행 일기장을 선물하면 어떨까요?"
+    },
+    {
+      "speaker": "jihun",
+      "shot": "shotB.png",
+      "emotion": "pleased and encouraging, building on her idea",
+      "emotion_ko": "반가워하며 격려하듯 그 생각에 덧붙이며",
+      "ko": "좋은 생각이에요. 거기에 응원 메시지도 써 주면 좋겠어요.",
+      "en": "Good idea. It would be nice to write some words of encouragement in it, too.",
+      "vi": "Ý hay đấy. Viết thêm vài lời động viên vào đó nữa thì tốt quá.",
+      "vi_back_ko": "좋은 생각이에요. 거기에 격려의 말을 몇 마디 더 덧붙이면 더 좋겠네요."
+    },
+    {
+      "speaker": "yujin",
+      "shot": "shotC.png",
+      "emotion": "warm and heartfelt, imagining writing the message",
+      "emotion_ko": "진심을 담아 따뜻하게, 메시지를 쓰는 모습을 떠올리며",
+      "ko": "네, 같이 써요. 저는 \"건강하게 잘 다녀오세요\"라고 쓸게요.",
+      "en": "Yes, let's write together. I'll write, \"Have a safe and healthy trip.\"",
+      "vi": "Vâng, chúng ta cùng viết nhé. Tôi sẽ viết: “Chúc bạn đi đường bình an và khỏe mạnh”.",
+      "vi_back_ko": "네, 함께 써 볼까요? 저는 이렇게 쓸게요: “안전하고 건강하게 여행하시길 바랍니다.”"
+    },
+    {
+      "speaker": "jihun",
+      "shot": "shotB.png",
+      "emotion": "warm and cheerful, wishing her well",
+      "emotion_ko": "따뜻하고 밝게 응원하는 마음으로",
+      "ko": "저는 \"돌아오면 여행 이야기 꼭 들려주세요\"라고 쓸게요.",
+      "en": "I'll write, \"Please be sure to tell me about your trip when you get back.\"",
+      "vi": "Tôi sẽ viết: “Khi trở về, nhất định hãy kể cho tôi nghe chuyện du lịch nhé”.",
+      "vi_back_ko": "나는 이렇게 쓸 거예요. “돌아오면 꼭 여행 이야기를 들려주세요.”"
+    }
+  ],
+  "shots": {
+    "shotA": "카페에서 선물 이야기를 나누며 밝게 웃는 지훈과 유진 투샷",
+    "shotB": "지훈 클로즈업. 다정하게 응원하는 밝은 표정",
+    "shotC": "유진 클로즈업. 아이디어를 내며 기분 좋게 웃는 표정"
+  },
+  "youtube": {
+    "en": {
+      "title": "Korean Conversation: Cheering Someone On ✈️ #shorts",
+      "description": "Today's Korean: 응원하기 (Cheering someone on)\n\n지훈: 현아 씨 마지막 출근일에 작은 선물을 주면 어떨까요?\n유진: 좋아요. 여행을 가니까 여행 노트가 어때요?\n지훈: 좋은 생각이에요. 거기에 응원 메시지도 써 주면 좋겠어요.\n유진: 네, 같이 써요. 저는 \"건강하게 잘 다녀오세요\"라고 쓸게요.\n지훈: 저는 \"돌아오면 여행 이야기 꼭 들려주세요\"라고 쓸게요.\n\nListen, then repeat slowly! #LearnKorean #KoreanConversation #Korean #shorts\n\nVoices and images were created with AI."
+    },
+    "vi": {
+      "title": "Hội thoại tiếng Hàn: Cổ vũ, động viên ✈️ #shorts",
+      "description": "Tiếng Hàn hôm nay: 응원하기 (Cổ vũ, động viên)\n\n지훈: 현아 씨 마지막 출근일에 작은 선물을 주면 어떨까요?\n유진: 좋아요. 여행을 가니까 여행 노트가 어때요?\n지훈: 좋은 생각이에요. 거기에 응원 메시지도 써 주면 좋겠어요.\n유진: 네, 같이 써요. 저는 \"건강하게 잘 다녀오세요\"라고 쓸게요.\n지훈: 저는 \"돌아오면 여행 이야기 꼭 들려주세요\"라고 쓸게요.\n\nNghe rồi nói theo nhé! #HocTiengHan #TiengHan #shorts\n\nGiọng nói và hình ảnh được tạo bằng AI."
+    }
+  },
+  "tiktok_vi": {
+    "caption": "Tiếng Hàn: Cổ vũ, động viên ✈️ Nghe rồi nói theo nhé! #hoctienghan #tienghan #tienghangiaotiep #korean"
+  },
+  "uploads": {},
+  "publish_date": "2027-01-01"
+}

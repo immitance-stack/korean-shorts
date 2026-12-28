@@ -1,0 +1,98 @@
+{
+  "id": "2026-W53-03",
+  "status": "draft",
+  "style": "photo",
+  "cast": "유진: 30대 초반 한국 여성 직장인, 턱선 길이의 단정한 검은 단발머리(보브), 연한 회색 재킷에 흰 티셔츠. 지훈: 30대 중반 한국 남성 직장인, 짧고 단정한 검은 머리에 얇은 은테 안경, 남색 니트 아래 흰 셔츠 깃. 회사 근처 카페에서 점심 후 이야기하는 직장 동료(존댓말). 베트남어 호칭: 서로 tôi/bạn. 이야기 설정: 동료 현아 씨가 회사를 그만두고 1년 계획으로 세계여행을 떠남(Hyun-ah).",
+  "topic": {
+    "ko": "이유 설명하기",
+    "en": "Explaining your reasons",
+    "vi": "Giải thích lý do"
+  },
+  "scene": "회사 근처 카페 (점심 후)",
+  "characters": [
+    {
+      "id": "jihun",
+      "name": "지훈",
+      "color": "#3f6fd1",
+      "voice": "Charon"
+    },
+    {
+      "id": "yujin",
+      "name": "유진",
+      "color": "#d64b72",
+      "voice": "Kore"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "yujin",
+      "shot": "shotC.png",
+      "emotion": "still doubtful but genuinely curious",
+      "emotion_ko": "여전히 의문이 있지만 진심으로 궁금해하며",
+      "ko": "그런데 꼭 1년씩이나 가야 할까요?",
+      "en": "But does it really have to be a whole year?",
+      "vi": "Nhưng liệu có nhất thiết phải đi hẳn một năm không?",
+      "vi_back_ko": "하지만 꼭 1년 동안이나 가야만 할까요?"
+    },
+    {
+      "speaker": "jihun",
+      "shot": "shotB.png",
+      "emotion": "thoughtful and sincere, explaining his reasons calmly",
+      "emotion_ko": "차분하고 진지하게 이유를 설명하며",
+      "ko": "회사에 다니면 길게는 못 가잖아요. 쉬면서 자기 자신도 돌아보고 새로운 계획도 세울 수 있으니까 한번쯤 장기 여행을 가는 건 좋은 것 같아요.",
+      "en": "When you work at a company, you can't take long trips. You can rest, reflect on yourself, and make new plans, so I think going on a long trip at least once is a good idea.",
+      "vi": "Đi làm thì đâu thể đi dài ngày được. Vừa nghỉ ngơi, vừa nhìn lại bản thân và lên kế hoạch mới, nên tôi nghĩ một lần đi du lịch dài ngày là điều tốt.",
+      "vi_back_ko": "일을 하다 보면 장기간 여행을 떠날 수는 없죠. 휴식을 취하면서 자신을 되돌아보고 새로운 계획을 세울 수 있으니, 가끔은 장기간 여행을 떠나는 것도 좋은 일이라고 생각합니다."
+    },
+    {
+      "speaker": "yujin",
+      "shot": "shotC.png",
+      "emotion": "softening, convinced, thinking of her own tiredness",
+      "emotion_ko": "마음이 누그러져 수긍하며 자기 피곤함도 떠올리는 듯",
+      "ko": "듣고 보니 그렇네요. 저도 가끔은 푹 쉬고 싶을 때가 있어요.",
+      "en": "Now that you mention it, that's true. Sometimes I want to just rest and relax, too.",
+      "vi": "Nghe bạn nói thì đúng thật. Thỉnh thoảng tôi cũng muốn được nghỉ ngơi thật thoải mái.",
+      "vi_back_ko": "당신 말씀대로네요. 가끔은 저도 정말 편안하게 쉬고 싶을 때가 있어요."
+    },
+    {
+      "speaker": "jihun",
+      "shot": "shotB.png",
+      "emotion": "relaxed and sympathetic, nodding along",
+      "emotion_ko": "편안하게 공감하며 고개를 끄덕이는 듯",
+      "ko": "맞아요. 바쁘게 지내다 보면 그럴 때가 있죠.",
+      "en": "Exactly. When you're busy, there are times like that.",
+      "vi": "Đúng vậy. Khi bận rộn, đôi khi cũng có những lúc như thế.",
+      "vi_back_ko": "맞아요. 바쁠 때는 가끔 그런 순간도 있죠."
+    },
+    {
+      "speaker": "yujin",
+      "shot": "shotC.png",
+      "emotion": "warm and curious, looking forward to the future",
+      "emotion_ko": "따뜻하게 궁금해하며 앞날을 기대하는 마음으로",
+      "ko": "현아 씨가 돌아오면 어떤 이야기를 해 줄지 궁금하네요.",
+      "en": "I wonder what stories Hyun-ah will tell us when she comes back.",
+      "vi": "Tôi tò mò không biết khi Hyun-ah trở về, bạn ấy sẽ kể cho chúng ta nghe những câu chuyện gì.",
+      "vi_back_ko": "현아가 돌아오면 우리에게 어떤 이야기를 들려줄지 궁금하네요."
+    }
+  ],
+  "shots": {
+    "shotA": "카페에서 이야기를 나누며 서서히 공감하는 지훈과 유진 투샷",
+    "shotB": "지훈 클로즈업. 차분하고 진지하게 설명하는 표정",
+    "shotC": "유진 클로즈업. 의문이 풀리며 수긍하는 부드러운 표정"
+  },
+  "youtube": {
+    "en": {
+      "title": "Korean Conversation: Explaining Reasons ✈️ #shorts",
+      "description": "Today's Korean: 이유 설명하기 (Explaining your reasons)\n\n유진: 그런데 꼭 1년씩이나 가야 할까요?\n지훈: 회사에 다니면 길게는 못 가잖아요. 쉬면서 자기 자신도 돌아보고 새로운 계획도 세울 수 있으니까 한번쯤 장기 여행을 가는 건 좋은 것 같아요.\n유진: 듣고 보니 그렇네요. 저도 가끔은 푹 쉬고 싶을 때가 있어요.\n지훈: 맞아요. 바쁘게 지내다 보면 그럴 때가 있죠.\n유진: 현아 씨가 돌아오면 어떤 이야기를 해 줄지 궁금하네요.\n\nListen, then repeat slowly! #LearnKorean #KoreanConversation #Korean #shorts\n\nVoices and images were created with AI."
+    },
+    "vi": {
+      "title": "Hội thoại tiếng Hàn: Giải thích lý do ✈️ #shorts",
+      "description": "Tiếng Hàn hôm nay: 이유 설명하기 (Giải thích lý do)\n\n유진: 그런데 꼭 1년씩이나 가야 할까요?\n지훈: 회사에 다니면 길게는 못 가잖아요. 쉬면서 자기 자신도 돌아보고 새로운 계획도 세울 수 있으니까 한번쯤 장기 여행을 가는 건 좋은 것 같아요.\n유진: 듣고 보니 그렇네요. 저도 가끔은 푹 쉬고 싶을 때가 있어요.\n지훈: 맞아요. 바쁘게 지내다 보면 그럴 때가 있죠.\n유진: 현아 씨가 돌아오면 어떤 이야기를 해 줄지 궁금하네요.\n\nNghe rồi nói theo nhé! #HocTiengHan #TiengHan #shorts\n\nGiọng nói và hình ảnh được tạo bằng AI."
+    }
+  },
+  "tiktok_vi": {
+    "caption": "Tiếng Hàn: Giải thích lý do ✈️ Nghe rồi nói theo nhé! #hoctienghan #tienghan #tienghangiaotiep #korean"
+  },
+  "uploads": {},
+  "publish_date": "2026-12-31"
+}

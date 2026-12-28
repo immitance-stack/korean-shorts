@@ -1,0 +1,98 @@
+{
+  "id": "2026-W53-02",
+  "status": "draft",
+  "style": "photo",
+  "cast": "유진: 30대 초반 한국 여성 직장인, 턱선 길이의 단정한 검은 단발머리(보브), 연한 회색 재킷에 흰 티셔츠. 지훈: 30대 중반 한국 남성 직장인, 짧고 단정한 검은 머리에 얇은 은테 안경, 남색 니트 아래 흰 셔츠 깃. 회사 근처 카페에서 점심 후 이야기하는 직장 동료(존댓말). 베트남어 호칭: 서로 tôi/bạn. 이야기 설정: 동료 현아 씨가 회사를 그만두고 1년 계획으로 세계여행을 떠남(Hyun-ah).",
+  "topic": {
+    "ko": "이해가 안 된다고 말하기",
+    "en": "Saying you don't understand",
+    "vi": "Nói rằng mình không hiểu"
+  },
+  "scene": "회사 근처 카페 (점심 후)",
+  "characters": [
+    {
+      "id": "jihun",
+      "name": "지훈",
+      "color": "#3f6fd1",
+      "voice": "Charon"
+    },
+    {
+      "id": "yujin",
+      "name": "유진",
+      "color": "#d64b72",
+      "voice": "Kore"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "jihun",
+      "shot": "shotB.png",
+      "emotion": "impressed and admiring, sharing good news about a coworker",
+      "emotion_ko": "동료의 소식에 감탄하고 존경하는 마음으로",
+      "ko": "현아 씨가 직장을 그만두고 1년 계획으로 세계여행을 간대요. 정말 대단한 것 같아요.",
+      "en": "I heard Hyun-ah is quitting her job to travel around the world for a year. I think that's really impressive.",
+      "vi": "Nghe nói Hyun-ah nghỉ việc để đi du lịch vòng quanh thế giới trong một năm. Tôi thấy thật tuyệt vời.",
+      "vi_back_ko": "현아가 1년 동안 세계 일주를 하려고 직장을 그만뒀다고 들었어요. 정말 멋지다고 생각해요."
+    },
+    {
+      "speaker": "yujin",
+      "shot": "shotC.png",
+      "emotion": "puzzled and doubtful, politely voicing her own honest view",
+      "emotion_ko": "이해가 안 되어 갸웃하며 조심스럽게 솔직한 생각을 말하며",
+      "ko": "저도 들었어요. 그런데 직장까지 그만두고 여행을 간다는 게 좀 이해가 안 돼요.",
+      "en": "I heard that, too. But I don't really understand why someone would quit their job to go on a trip.",
+      "vi": "Tôi cũng nghe nói rồi. Nhưng việc bỏ việc để đi du lịch thì tôi thấy hơi khó hiểu.",
+      "vi_back_ko": "저도 그 얘기를 들었어요. 하지만 일을 그만두고 여행을 떠난다는 건 좀 이해하기 어렵네요."
+    },
+    {
+      "speaker": "jihun",
+      "shot": "shotB.png",
+      "emotion": "mildly surprised, friendly and a little envious",
+      "emotion_ko": "조금 놀라지만 친근하게, 살짝 부러운 듯",
+      "ko": "그래요? 저는 오히려 부러운데요.",
+      "en": "Really? I'm actually a little envious.",
+      "vi": "Vậy sao? Tôi lại thấy ngưỡng mộ đấy.",
+      "vi_back_ko": "그래요? 저는 오히려 존경스럽네요."
+    },
+    {
+      "speaker": "yujin",
+      "shot": "shotC.png",
+      "emotion": "unconvinced, calmly making her point",
+      "emotion_ko": "납득이 안 된다는 듯 차분하게 자기 주장을 말하며",
+      "ko": "회사에 다니면서도 여행은 할 수 있을 텐데요.",
+      "en": "You'd think she could still travel while working at a company.",
+      "vi": "Vừa đi làm vẫn có thể đi du lịch được mà.",
+      "vi_back_ko": "일하면서도 여행을 갈 수 있잖아요."
+    },
+    {
+      "speaker": "jihun",
+      "shot": "shotB.png",
+      "emotion": "warm and understanding, respectful of a different opinion",
+      "emotion_ko": "의견이 다른 것을 이해하며 따뜻하고 부드럽게",
+      "ko": "사람마다 생각이 다르니까요. 저는 정말 용기 있다고 생각해요.",
+      "en": "Everyone thinks differently. I think she's really brave.",
+      "vi": "Mỗi người một suy nghĩ mà. Tôi thấy bạn ấy thực sự rất dũng cảm.",
+      "vi_back_ko": "사람마다 생각이 다르니까요. 저는 그분이 정말 용감하다고 생각해요."
+    }
+  ],
+  "shots": {
+    "shotA": "카페에서 서로 다른 생각을 이야기하는 지훈과 유진 투샷",
+    "shotB": "지훈 클로즈업. 감탄하다가 조금 놀라 부러워하는 표정",
+    "shotC": "유진 클로즈업. 갸웃하며 납득이 안 된다는 표정"
+  },
+  "youtube": {
+    "en": {
+      "title": "Korean Conversation: I Don't Understand ✈️ #shorts",
+      "description": "Today's Korean: 이해가 안 된다고 말하기 (Saying you don't understand)\n\n지훈: 현아 씨가 직장을 그만두고 1년 계획으로 세계여행을 간대요. 정말 대단한 것 같아요.\n유진: 저도 들었어요. 그런데 직장까지 그만두고 여행을 간다는 게 좀 이해가 안 돼요.\n지훈: 그래요? 저는 오히려 부러운데요.\n유진: 회사에 다니면서도 여행은 할 수 있을 텐데요.\n지훈: 사람마다 생각이 다르니까요. 저는 정말 용기 있다고 생각해요.\n\nListen, then repeat slowly! #LearnKorean #KoreanConversation #Korean #shorts\n\nVoices and images were created with AI."
+    },
+    "vi": {
+      "title": "Hội thoại tiếng Hàn: Tôi không hiểu ✈️ #shorts",
+      "description": "Tiếng Hàn hôm nay: 이해가 안 된다고 말하기 (Nói rằng mình không hiểu)\n\n지훈: 현아 씨가 직장을 그만두고 1년 계획으로 세계여행을 간대요. 정말 대단한 것 같아요.\n유진: 저도 들었어요. 그런데 직장까지 그만두고 여행을 간다는 게 좀 이해가 안 돼요.\n지훈: 그래요? 저는 오히려 부러운데요.\n유진: 회사에 다니면서도 여행은 할 수 있을 텐데요.\n지훈: 사람마다 생각이 다르니까요. 저는 정말 용기 있다고 생각해요.\n\nNghe rồi nói theo nhé! #HocTiengHan #TiengHan #shorts\n\nGiọng nói và hình ảnh được tạo bằng AI."
+    }
+  },
+  "tiktok_vi": {
+    "caption": "Tiếng Hàn: Tôi không hiểu ✈️ Nghe rồi nói theo nhé! #hoctienghan #tienghan #tienghangiaotiep #korean"
+  },
+  "uploads": {},
+  "publish_date": "2026-12-30"
+}

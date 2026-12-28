@@ -1,0 +1,98 @@
+{
+  "id": "2026-W53-01",
+  "status": "draft",
+  "style": "photo",
+  "cast": "유진: 30대 초반 한국 여성 직장인, 턱선 길이의 단정한 검은 단발머리(보브), 연한 회색 재킷에 흰 티셔츠. 지훈: 30대 중반 한국 남성 직장인, 짧고 단정한 검은 머리에 얇은 은테 안경, 남색 니트 아래 흰 셔츠 깃. 회사 근처 카페에서 점심 후 이야기하는 직장 동료(존댓말). 베트남어 호칭: 서로 tôi/bạn. 이야기 설정: 동료 현아 씨가 회사를 그만두고 1년 계획으로 세계여행을 떠남(Hyun-ah).",
+  "topic": {
+    "ko": "소식 전하기",
+    "en": "Sharing news",
+    "vi": "Chia sẻ tin tức"
+  },
+  "scene": "회사 근처 카페 (점심 후)",
+  "characters": [
+    {
+      "id": "jihun",
+      "name": "지훈",
+      "color": "#3f6fd1",
+      "voice": "Charon"
+    },
+    {
+      "id": "yujin",
+      "name": "유진",
+      "color": "#d64b72",
+      "voice": "Kore"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "jihun",
+      "shot": "shotB.png",
+      "emotion": "hushed and a little excited, leaning in to share news at a cafe",
+      "emotion_ko": "카페에서 소식을 전하려고 목소리를 낮추고 살짝 들떠서",
+      "ko": "현아 씨 소식 들었어요?",
+      "en": "Have you heard the news about Hyun-ah?",
+      "vi": "Bạn đã nghe tin về Hyun-ah chưa?",
+      "vi_back_ko": "현아에 대한 소식 들으셨나요?"
+    },
+    {
+      "speaker": "yujin",
+      "shot": "shotC.png",
+      "emotion": "curious and mildly surprised, wondering what it is",
+      "emotion_ko": "무슨 일인지 궁금해하며 살짝 놀라서",
+      "ko": "아니요. 무슨 소식이에요?",
+      "en": "No. What's the news?",
+      "vi": "Chưa. Có tin gì vậy?",
+      "vi_back_ko": "아직 아니에요. 무슨 소식이에요?"
+    },
+    {
+      "speaker": "jihun",
+      "shot": "shotB.png",
+      "emotion": "serious and a bit stunned, still taking the news in himself",
+      "emotion_ko": "아직 믿기지 않는 듯 진지하고 조금 놀란 채로",
+      "ko": "현아 씨가 곧 회사를 그만둔대요.",
+      "en": "I heard Hyun-ah is going to quit her job soon.",
+      "vi": "Nghe nói Hyun-ah sắp nghỉ việc rồi.",
+      "vi_back_ko": "현아가 곧 퇴사한다고 들었어."
+    },
+    {
+      "speaker": "yujin",
+      "shot": "shotC.png",
+      "emotion": "shocked and worried about a coworker",
+      "emotion_ko": "동료가 걱정되어 깜짝 놀라며",
+      "ko": "네? 정말요? 왜요?",
+      "en": "Huh? Really? Why?",
+      "vi": "Hả? Thật à? Tại sao vậy?",
+      "vi_back_ko": "네? 정말요? 왜요?"
+    },
+    {
+      "speaker": "jihun",
+      "shot": "shotB.png",
+      "emotion": "calm and a little apologetic, promising to find out more",
+      "emotion_ko": "차분하게, 잘 몰라 조금 미안해하며 알아보겠다고 약속하듯",
+      "ko": "저도 자세히는 몰라요. 내일 더 알아보고 얘기해 줄게요.",
+      "en": "I don't know the details either. I'll find out more tomorrow and let you know.",
+      "vi": "Tôi cũng không biết rõ lắm. Ngày mai tôi sẽ tìm hiểu thêm rồi nói cho bạn biết.",
+      "vi_back_ko": "저도 잘 모르겠습니다. 내일 좀 더 알아보고 알려드리겠습니다."
+    }
+  ],
+  "shots": {
+    "shotA": "카페 테이블에서 소식을 전하듯 몸을 기울여 이야기하는 지훈과 유진 투샷",
+    "shotB": "지훈 클로즈업. 소식을 전하려고 살짝 들떠 진지한 표정",
+    "shotC": "유진 클로즈업. 궁금하고 놀란 표정"
+  },
+  "youtube": {
+    "en": {
+      "title": "Korean Conversation: Sharing News ✈️ #shorts",
+      "description": "Today's Korean: 소식 전하기 (Sharing news)\n\n지훈: 현아 씨 소식 들었어요?\n유진: 아니요. 무슨 소식이에요?\n지훈: 현아 씨가 곧 회사를 그만둔대요.\n유진: 네? 정말요? 왜요?\n지훈: 저도 자세히는 몰라요. 내일 더 알아보고 얘기해 줄게요.\n\nListen, then repeat slowly! #LearnKorean #KoreanConversation #Korean #shorts\n\nVoices and images were created with AI."
+    },
+    "vi": {
+      "title": "Hội thoại tiếng Hàn: Chia sẻ tin tức ✈️ #shorts",
+      "description": "Tiếng Hàn hôm nay: 소식 전하기 (Chia sẻ tin tức)\n\n지훈: 현아 씨 소식 들었어요?\n유진: 아니요. 무슨 소식이에요?\n지훈: 현아 씨가 곧 회사를 그만둔대요.\n유진: 네? 정말요? 왜요?\n지훈: 저도 자세히는 몰라요. 내일 더 알아보고 얘기해 줄게요.\n\nNghe rồi nói theo nhé! #HocTiengHan #TiengHan #shorts\n\nGiọng nói và hình ảnh được tạo bằng AI."
+    }
+  },
+  "tiktok_vi": {
+    "caption": "Tiếng Hàn: Chia sẻ tin tức ✈️ Nghe rồi nói theo nhé! #hoctienghan #tienghan #tienghangiaotiep #korean"
+  },
+  "uploads": {},
+  "publish_date": "2026-12-29"
+}
