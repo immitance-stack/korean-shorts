@@ -1,6 +1,6 @@
 {
   "id": "2026-W53-01",
-  "status": "awaiting_approval",
+  "status": "uploaded",
   "style": "photo",
   "cast": "유진: 30대 초반 한국 여성 직장인, 턱선 길이의 단정한 검은 단발머리(보브), 연한 회색 재킷에 흰 티셔츠. 지훈: 30대 중반 한국 남성 직장인, 짧고 단정한 검은 머리에 얇은 은테 안경, 남색 니트 아래 흰 셔츠 깃. 회사 근처 카페에서 점심 후 이야기하는 직장 동료(존댓말). 베트남어 호칭: 서로 tôi/bạn. 이야기 설정: 동료 현아 씨가 회사를 그만두고 1년 계획으로 세계여행을 떠남(Hyun-ah).",
   "topic": {
@@ -93,7 +93,11 @@
   "tiktok_vi": {
     "caption": "Tiếng Hàn: Chia sẻ tin tức ✈️ Nghe rồi nói theo nhé! #hoctienghan #tienghan #tienghangiaotiep #korean"
   },
-  "uploads": {},
+  "uploads": {
+    "youtube_en": "https://www.youtube.com/watch?v=DgfNq-QpKgg",
+    "youtube_vi": "https://www.youtube.com/watch?v=Ap-VN1FHL4A",
+    "uploaded_at": "2026-12-29T18:26+09:00"
+  },
   "publish_date": "2026-12-29",
   "production_note": "12/29 제작. 사진: Cloudflare(새 인물, 지훈·유진). 음성: 3·5번 대사는 감정 음성(받아쓰기 일치 확인), 1·2·4번 대사는 기본 음성. 1·2번 감정 음성은 받아쓰기에서 한 번 다르게 들렸고(연예/어뇨), 4번은 Gemini 무료 한도(429)로 개별 검사를 못 해 안전하게 기본 음성으로 교체. 기본 음성 5문장 모두 받아쓰기 일치. check 오류 0, 길이 43.1초. 교체 후 전체 이어붙인 음성의 받아쓰기는 한도 때문에 못 함(구성 음성은 각각 검증됨)."
 }
