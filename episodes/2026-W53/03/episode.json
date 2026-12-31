@@ -1,6 +1,6 @@
 {
   "id": "2026-W53-03",
-  "status": "script_approved",
+  "status": "awaiting_approval",
   "style": "photo",
   "cast": "유진: 30대 초반 한국 여성 직장인, 턱선 길이의 단정한 검은 단발머리(보브), 연한 회색 재킷에 흰 티셔츠. 지훈: 30대 중반 한국 남성 직장인, 짧고 단정한 검은 머리에 얇은 은테 안경, 남색 니트 아래 흰 셔츠 깃. 회사 근처 카페에서 점심 후 이야기하는 직장 동료(존댓말). 베트남어 호칭: 서로 tôi/bạn. 이야기 설정: 동료 현아 씨가 회사를 그만두고 1년 계획으로 세계여행을 떠남(Hyun-ah).",
   "topic": {
@@ -40,9 +40,9 @@
       "emotion": "thoughtful and sincere, explaining his reasons calmly",
       "emotion_ko": "차분하고 진지하게 이유를 설명하며",
       "ko": "회사에 다니면 길게는 못 가잖아요. 쉬면서 자기 자신도 돌아보고 새로운 계획도 세울 수 있으니까 한번쯤 장기 여행을 가는 건 좋은 것 같아요.",
-      "en": "When you work at a company, you can't take long trips. You can rest, reflect on yourself, and make new plans, so I think going on a long trip at least once is a good idea.",
-      "vi": "Đi làm thì đâu thể đi dài ngày được. Vừa nghỉ ngơi, vừa nhìn lại bản thân và lên kế hoạch mới, nên tôi nghĩ một lần đi du lịch dài ngày là điều tốt.",
-      "vi_back_ko": "일을 하다 보면 장기간 여행을 떠날 수는 없죠. 휴식을 취하면서 자신을 되돌아보고 새로운 계획을 세울 수 있으니, 가끔은 장기간 여행을 떠나는 것도 좋은 일이라고 생각합니다."
+      "en": "You can't travel long while working. I think one long trip for rest, reflection, and new plans is a good idea.",
+      "vi": "Đi làm thì khó đi dài ngày. Nghỉ ngơi, nhìn lại bản thân, lên kế hoạch mới – một chuyến đi dài cũng tốt.",
+      "vi_back_ko": "일하다 보면 며칠씩 긴 여행을 떠나기 어렵다. 휴식을 취하고, 자신을 되돌아보며, 새로운 계획을 세우는 데 있어 긴 여행도 좋은 방법이다."
     },
     {
       "speaker": "yujin",
@@ -94,5 +94,6 @@
     "caption": "Tiếng Hàn: Giải thích lý do ✈️ Nghe rồi nói theo nhé! #hoctienghan #tienghan #tienghangiaotiep #korean"
   },
   "uploads": {},
-  "publish_date": "2026-12-31"
+  "publish_date": "2026-12-31",
+  "production_note": "12/31 제작. 사진: Cloudflare, 1편 사진 기준으로 같은 얼굴 유지. 음성: 감정 음성 5문장 모두 사용. 받아쓰기: 영상 전체(voice·slow) 모두 대본과 일치(첫 시도는 중간에 잘려 다시 실행). 자막: 2번째 대사의 영어·베트남어가 3줄로 넘쳐 짧게 고치고 베트남어는 DeepL 역번역으로 뜻 확인. check 오류 0, 길이 80.5초."
 }
