@@ -1,6 +1,6 @@
 {
   "id": "2026-W53-03",
-  "status": "awaiting_approval",
+  "status": "uploaded",
   "style": "photo",
   "cast": "유진: 30대 초반 한국 여성 직장인, 턱선 길이의 단정한 검은 단발머리(보브), 연한 회색 재킷에 흰 티셔츠. 지훈: 30대 중반 한국 남성 직장인, 짧고 단정한 검은 머리에 얇은 은테 안경, 남색 니트 아래 흰 셔츠 깃. 회사 근처 카페에서 점심 후 이야기하는 직장 동료(존댓말). 베트남어 호칭: 서로 tôi/bạn. 이야기 설정: 동료 현아 씨가 회사를 그만두고 1년 계획으로 세계여행을 떠남(Hyun-ah).",
   "topic": {
@@ -93,7 +93,11 @@
   "tiktok_vi": {
     "caption": "Tiếng Hàn: Giải thích lý do ✈️ Nghe rồi nói theo nhé! #hoctienghan #tienghan #tienghangiaotiep #korean"
   },
-  "uploads": {},
+  "uploads": {
+    "youtube_en": "https://www.youtube.com/watch?v=-u3GDXGGSNU",
+    "youtube_vi": "https://www.youtube.com/watch?v=nlGoXE3XSb4",
+    "uploaded_at": "2027-01-02T20:17+09:00"
+  },
   "publish_date": "2026-12-31",
   "production_note": "12/31 제작. 사진: Cloudflare, 1편 사진 기준으로 같은 얼굴 유지. 음성: 감정 음성 5문장 모두 사용. 받아쓰기: 영상 전체(voice·slow) 모두 대본과 일치(첫 시도는 중간에 잘려 다시 실행). 자막: 2번째 대사의 영어·베트남어가 3줄로 넘쳐 짧게 고치고 베트남어는 DeepL 역번역으로 뜻 확인. check 오류 0, 길이 80.5초. 1/2 사용자 요청으로 남자 클로즈업(shotB)의 인중 수염 자국을 지우고 다시 렌더(음성·자막 그대로)."
 }
